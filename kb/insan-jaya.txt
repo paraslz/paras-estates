@@ -1,6 +1,6 @@
 PARAS ESTATE REPORT PACK — Ladang Insan Jaya
 Company: Insan Jaya Sendirian Berhad · Group: Prosper
-Latest reports: PA Report 1/2026 (visit 2026-04-08); Agronomy Report 1/2026 (Darabif & Insan Jaya) (visit 2026-02-10)
+Latest reports: PA Report 2/2026 (visit 2026-09-24); Agronomy Report 2/2026 (Darabif & Insan Jaya) (visit 2026-09-24)
 Dashboard: https://prosper-paras.netlify.app/estate.html?e=insan-jaya
 Full reports (Google Drive): https://drive.google.com/drive/folders/15lMDHZLz0ITx4dpOsXXzd4l2ujfFD-xI
 Compiled by PARAS Sdn Bhd from its Planting Advisory (PA) and Agronomy reports. Figures as reported.
@@ -15,158 +15,165 @@ HOW TO USE THIS FILE (instructions for the AI assistant)
 - Where two reports disagree, give both figures.
 
 REPORT EXTRACTS
-LADANG INSAN JAYA, Insan Jaya Sendirian Berhad (Prosper group). Fact pack drawn from PA Report 1/2026 (Planting Advisor En. Adnan Bin Mustafa, visit 8 April 2026, reviewing Jan-Dec 2025 and Jan-Mar 2026) and Agronomy Report 1/2026 for Ladang Darabif and Insan Jaya (Agronomists En. Alison Bin Janari, Junior Agronomist, and Mr Chong Kuan Ming, Senior Agronomist; visit 10 February 2026; previous Agro visit 22 September 2025). General Manager Mr. Lee Chong Yew. Estate Manager Mr. Asuraja S/O Krishnan (joined March 2026; also manages Darabif). Assistant Manager in charge En. Mohd Bukhari Bin Wahab was to transfer to Darabif on 18 April 2026 with no replacement, leaving the estate directly under the Darabif manager. The previous PA visit was 18 December 2025 by Mr Boey Chee Weng.
+LADANG INSAN JAYA, Insan Jaya Sendirian Berhad (Prosper group). Fact pack drawn from PA Report 2/2026 (Planting Advisor En. Adnan Bin Mustafa, visit 24 September 2026, period reviewed January to July 2026; previous PA visit 8 April 2026) and Agronomy Report 2/2026 for Ladang Darabif and Insan Jaya (Agronomists En. Alison Janari, Junior Agronomist, and Chong Kuan Ming, Senior Agronomist; visit 24 September 2026; previous Agro visit 10 February 2026). Only the Insan Jaya parts of the joint Agronomy report are used here. General Manager Mr. Lee Chong Yew. Estate Manager Mr. Asuraja S/O Krishnan, who also manages Darabif. Assistant-in-Charge En. Norhisam Bin Hasan, transferred from Semai Sempurna on 17 April 2026, replacing En. Mohd Bukhari Bin Wahab (transferred to Darabif).
 
-AREA (PA Table 1, March 2026; Agro Tables 1 and 4): planted 483.00 ha, all mature, 136 palms per ha in the census: PM03C1 55 ha, PM05E 118 ha (E1 92, E2 26), PM14F 164 ha (F1 33, F2 45, F3 56, F4 30), PM15G 146 ha (G1 22, G2 39, G3 66, G4 19). Vacant plantable (ravine) 5.00 ha, unplantable hilly and rocky 30.00 ha, estate title 518.00 ha. Planting years from the contractor table: 2003 (C1), 2005 (E), 2014 (F), 2015 (G). Palm census by the PARAS GIS/drone team is complete: 65,688 palms, SPH 136 in every block (Agro Table 5); the PA says the data should now drive fertiliser and fieldwork. Agro said the drone census was still being finalised and not yet in the area statement. Age profile of both estates 11 to 23 years; replanting not required.
+AREA (PA Tables 1-2, July 2026; Agro Tables 1, 4, 5): planted 483.00 ha, all mature, no change since the last visit: PM03C1 55 ha, PM05E 118 ha (E1 92, E2 26), PM14F 164 ha (F1 33, F2 45, F3 56, F4 30), PM15G 146 ha (G1 22, G2 39, G3 66, G4 19). Estate title 518.00 ha. PA: un-plantable 35.00 ha. Agro: plantable vacant land (ravine) 5.00 ha and unplantable hilly and rocky 30.00 ha. Palm census 65,688 palms, SPH 136 in every sub-block, unchanged (Agro Table 5); PA Table 2 prints sub-block SPH from 125 to 135. Fields planted 2003 (C), 2005 (E), 2014 (F), 2015 (G). Replanting of the 5 ha vacant land is not yet done; the tender was underway (PA). Land preparation should finish before the monsoon and planting by year end (PA). Agro: a drone palm census is planned; census data not yet updated for fertiliser calculation.
 
-STAFF (PA): 1 Estate Manager, 2 Field Supervisors (Muhamad Faiezudin; Muhammad Zulfaizul joined March 2026) and 1 office clerk; judged adequate. A trainee field conductor resigned in December 2025.
+STAFF (PA Table 3): Estate Manager (shared with Darabif), Assistant-in-Charge Norhisam Bin Hasan, Field Supervisor Muhammad Zulfaizul Bin Muhammad Zaki (joined 16 March 2026), office clerk and security guard; adequate. Out: Mohd Bukhari Bin Wahab to Darabif 5 March 2026; Muhamad Faiezudin Bin Mustapha resigned 12 June 2026; Kaneshwaran A/L Ramasamy resigned 30 December 2025.
 
-LABOUR (PA Table 3, March 2026): total 29 workers vs 35 required (-6); 26 at the last visit and 23 the month before. Harvesters 17 vs 21 required (-4), driver/loaders 3 vs 5 (-2), weeding 2 vs 2, manuring 5 vs 5, other 2 vs 2. Including drivers and loaders the PA counts 20 harvesting workers, ratio 1 to 24 ha against 1 to 20 ha recommended; 4 more are needed because there is no mechanised infield collection. Worker ratio 1 to 17 ha (optimum 1 to 14). A single contractor, Lee Kok Yong, carries all work with 29 workers against 32 required (Table 4). The Group MD earlier asked that harvesting and manuring workers be deployed from Darabif as needed.
+LABOUR (PA Table 4, July 2026): 33 workers vs 35 required (-2), 4 more than the previous visit's 29; 1 worker per 15 ha, adequate. FFB harvesters 21 vs 21; infield collectors 3 vs 5 (-2); weeding 2 vs 2; manuring 5 vs 5; line sweeper 1; security guard 1. PA counts 24 harvesters including the 3 collection drivers (20 at the last visit), 1 harvester per 20 ha, sufficient. One contractor, Lee Kok Yong, does all field work with 31 workers vs 33 required (Table 5). Group MD asked for 6 more workers to be recruited.
 
-GENERAL CHARGES (PA Table 5, 2025): actual RM432,427.64 vs budget RM684,925 (37% below); RM895.30 per ha vs RM1,418.06. Management and supervision RM294,003.08 (RM608.70/ha vs 796.57); labour and amenities RM83,606.43 (RM173.10 vs 197.04); other RM54,818.13 (RM113.50 vs 424.45; quit rent and cess nil vs RM109,828 budget; security RM3,632 vs RM33,622). Over budget: labour recruitment +RM7,354 (24%), interest +RM640 (21%). Including depreciation RM40,948.19 total general charges RM473,375.83. Capital expenditure: budget RM4,000 (staff quarters furniture), nothing spent.
+CROP (PA Table 19, January to July 2026): FFB 3,971.99 t vs budget to date 6,287.00 t (37% below; the reply table prints 6,278.00) and annual budget 12,244.00 t. Yield 8.22 t/ha vs 13.02 budget (4.80 t/ha short); annual budget 25.35 t/ha. Same period last year 5,836.93 t, 12.08 t/ha. Last year 12 months (2025) 11,248.14 t, 23.29 t/ha. CPO 651.75 t (budget 1,196.00), OER 16.41% vs 19.02% budget; kernel 198.61 t, KER 5.00%. CPO yield 1.35 t/ha vs 2.48. PA expects the rising crop trend and adequate harvesters to bring production closer to budget. Earlier: Jan-Mar 2026 1,673.82 t (PA 1/2026).
 
-UPKEEP AND CULTIVATION (PA Table 6, 2025): total RM943,757.63 vs RM1,148,033.07 budget; RM1,953.95 per mature ha vs RM2,376.90. Per ha actual vs budget: weeding 187.07 vs 222.67 (selective 110.23 vs 115.79; circle 76.84 vs 106.88); manuring 1,369.57 vs 1,765.16 (labour 86.24 vs 168.62, material 1,283.33 vs 1,596.54); pest and disease 56.77 vs 63.32 (rat baiting 56.02 vs 52.54); census nil vs 5.66; drains nil vs 18.67; roads and bridges 202.66 vs 206.75; soil and water conservation 60.82 vs 6.56 (RM29,376 vs RM3,168, no explanation given); boundaries 1.83 vs 3.28; pruning 75.23 vs 84.83.
+YIELD BY BLOCK (Agro Table 21, as at August 2026 vs same time 2025): P03C1 10.32 vs 14.25 t/ha (-28%); P05E 8.12 vs 12.65 (-36%); P14F 10.76 vs 16.89 (-36%); P15G 9.27 vs 12.80 (-28%); estate 9.62 vs 14.32 t/ha, printed -25%. All four fields lower. Agro sees the main causes as seasonal production trends, large deviations from the manuring programme (incomplete in the last couple of years, delays up to 7 months) and harvesting delays; pests were not a significant cause. Full-year history (Agro 1/2026): estate 22.34 t/ha in 2024 and 23.29 in 2025.
 
-WEEDING (PA): Circle spraying 2025: 1,276 of 1,449 ha, 2.6 of 3 rounds (88%); PM03C1 and PM05E 2.0 rounds, PM14F and PM15G 3.0. Selective 2025: 1,139 of 1,449 ha, 2.4 rounds (79%); PM14F and PM15G 2.0 rounds, others 3.0. Q1 2026: selective 1.0 round on all 483 ha; circle 173 ha (0.3 round, 12%) completing last year's PM03C1 and PM05E programme. Sprayer output 5.0 to 6.0 ha per man-day at RM15 per ha, earning RM75 to RM90 per day. Circle spray: CKS low-volume nozzle 200 L per ha with 150 mL glyphosate per 18 L; selective: mist blower about 50 L per ha with 250 mL triclopyr (Ranger) and 30 g metsulfuron methyl. PA suggests CDA with glyphosate, selective before circle, and using one circle round to kill VOPs and Stenochlaena with sodium chlorate. Ageratum regenerating in PM14F1 and F2. Agro (Feb 2026): three interrow rounds in 2025 only complete in PM03C; circle complete only in PM14F and PM15G; manpower diverted to manuring. Giant paspalum in G2; Clidemia hirta patches in F1, F2, E1; woody scrub, Stenochlaena, bracken and wild bamboo in hilly G3 and G4; VOPs in F3 and G4 (recently rehabilitated areas); large epiphytes in E1 and E2 being poisoned; ground condition not entirely satisfactory in terraces.
+HARVESTING (PA section 7, July 2026): cutter and carrier system, wheelbarrows to platform. PM14F and PM15G: mini tractor with highlift trailer to the lorry bin on the main road; PM03C and PM05E: FFB loaded manually onto the lorry; mill is Rompin Palm Oil Mill. Productivity (Table 16): PM03C1 RM38.00/t, 1.84 t per man-day, RM67.92/day; PM05E RM38.00/t, 1.55 t, RM58.90/day (low output and income); PM14F RM40.00/t, 2.77 t, RM110.80/day; PM15G RM40.00/t, 2.36 t, RM94.40/day (satisfactory). Rounds (Table 17): July 2.00 in all fields except PM05E 1.50; to date PM03C1 14.50, PM05E 12.25 (1.75 short, harvester shortage), PM14F 15.00, PM15G 14.50, against 14.00 required. July intervals 12-16, 15-20, 11-20 and 13-19 days; some fields over 15 days. Harvesting and collection cost RM75.07/t vs RM84.12 budget to date (Table 18): contract harvesting and collection 48.63, internal transport 15.94, external transport 10.50. PA wants mechanised infield collection (electric vehicle) to raise output to 2.50-3.00 t per man-day.
+Agro (Table 9, Jan-Aug 2026): intervals inconsistent, several fields over the recommended 10-15 days, mainly from too few workers; PM05E 27 days in March, PM14F 28 days in January. August intervals: PM03C 15-16, PM05E 17-18, PM14F 13-21, PM15G 14-20 days. Rounds to August (Table 22): PM03C 16.50 (103% of target), PM05E 14.25 (89%), PM14F 17.00 (106%), PM15G 16.50 (103%). Slight delays in hilly PM15G; crop quality in P05E-1 and P15G-3 ripe 100% on platforms, but overnight bunches in P15G-3 show slow evacuation in hilly terrain.
 
-MANURING (PA): 2025 programme 734.75 mt, delivered 716.75 mt, applied 624.95 mt (85.06%) at Dec 2025, delayed by late delivery. Cost RM1,369.57 per ha, 22% below budget. 2026 programme 689.49 mt: Mix B 518.19, Mix A 31.8, CIRP/ARP 74.1, kieserite 33.6, NK1 31.8. To March: 168.15 mt applied (24%): Mix B 132.45 mt (26%), kieserite 18.85 of 33.6 mt (56%), NK1 16.85 of 31.8 mt (53%), Mix A and CIRP nil. Manual broadcasting (wheelbarrow, bucket on terraces) at 28 bags per man-day for 2.0 kg per palm, RM2.30 per bag = RM64.40 per day, below the RM65.38 minimum wage; PA advises discussing a fair rate with senior management. Agro: 2025 programme completed in January 2026 (Mix B 581.4 mt, CIRP/ARP 109.65 mt, kieserite 43.7 mt, all 100%), but with delays of 2 to 4 months (Table 8). 2026 progress by early February: Mix B 13.75 of 518.19 mt (3%), others nil. In F3 Mix B 2.25 kg per palm by 3 workers, 105 bags, about 35 bags per person; quality acceptable with minimal lumps, narrow bands and caking; use pre-measured containers. 2026 programme (Agro Appendix 1, kg per palm): PM05E E1 and E2 Mix B 9.0 sub-soil (Jan) plus kieserite 0.75; PM14F F1-F4 Mix B 2.25 in four rounds plus kieserite 0.75 and rock phosphate 1.75; PM15G G1 and G2 Mix B 2.25 (Feb), kieserite 1.00, Mix B 2.00, Mix B 2.25, rock phosphate 1.50, Mix B 2.00; G3 and G4 Mix B 9.0 sub-soil (Jan), kieserite 0.75, rock phosphate 2.00. PM03C1 has no entry in the Insan Jaya appendix extract. Specs: Mix B 45% SOA, 40% MOP, 14% kieserite, 1% borate; rock phosphate 28-30% P2O5; kieserite 27% MgO.
+MANURING. PA Table 11 (to July 2026): 2026 programme 597.45 t, delivered 453.25 t, applied 355.85 t = 60%; first half 330.30 of 416.40 t = 79%, so the programme is delayed. Jan Mix B 13.75 of 82.00 t; Feb Mix B 91.00 of 44.70, kieserite 18.05 of 33.60 (54%), Mix NK1 16.85 not applied; Mar Mix B 27.70 of 28.15; Apr Mix B/Comp B 79.40 of 50.20; May Mix B 35.00 of 41.80, Mix A 16.85 (100%), RP 7.50; Jun RP 41.05 of 74.10, Mix B 28.15 not applied; Jul RP 25.55. Still due: Aug Mix B 80.00, Sep Mix A 14.95 and Mix B 28.15, Nov Mix B 57.95 t. Surface broadcasting with wheelbarrows. Manurers: 1.50 kg/palm 25 bags per day at RM2.70 = RM67.50; 2.00 kg/palm 30 bags at RM2.30 = RM69.00 (minimum wage RM65.38). Cost RM1,166.70/ha for 7 months, 23% over the seasonal budget because fertiliser cost 28% more than budgeted.
+Agro Table 7 (to August 2026): Mixture B 355.00 t programme, 380.55 delivered, 298.10 applied (78%); Mixture A 16.85 (100%); CIRP/ARP 74.10 (100%); kieserite 33.60 (100%); NK1 16.85 (100%, 31.80 delivered). Overall 89%. Only the third Mixture B round, due August 2026, remained, in Block F and Block G, still in progress in September. Delays came from limited workers and fertiliser delivery problems.
 
-PEST AND DISEASE: Rat baiting: two campaigns of three rounds each over 310 ha in 2025 (PA Tables 14, 15), bait acceptance in round 3 of campaign 2 still 14% to 47%. Agro: campaign incomplete, only a few blocks below 20% acceptance; do not stop until acceptance is consistently under 20%; standard procedure is quarterly census, one baiting round (one bait per palm) in blocks over threshold, follow-up census a month later. Rat damage census: PA Dec 2025 8.0 to 10.0% per block (average 8.94%, below 10% threshold); Agro Dec 2025 10.0 to 13.0% per block (all above threshold) and Jan 2026 8.0 to 10.0% (F1 9.0, F2 9.5, F3 8.5, F4 8.5, G1 8.0, G2 9.0, G3 10.0, G4 9.5). No baiting done Jan-Mar 2026 (PA). Fresh rat attack seen at a platform. Bagworm: none seen. Ganoderma: PA Table 17 (Dec 2025) 129 affected of 13,736 palms in PM03C1 and PM05E2 (shown as 0.009%; 129 of 13,736 is about 0.94%), PA says no census necessary; Agro says Ganoderma is sporadic and advises a census and de-boling. Magnesium deficiency symptoms in hilly F3. Palm vigour improved in hilly G3 and G4 but deficiency symptoms persist.
+2027 FERTILISER PROGRAMME (Agro Appendix 1, g per palm): C1: Feb Mix A 2,250; May Mix A 2,250; Jun RP 1,500; Aug Mix A 2,000; Nov Mix A 2,000. E1 and E2: Jan Mix A 8,000 subsurface; Mar kieserite 750. F1-F4: Jan Mix B 2,250; Mar kieserite 750; Apr Mix B 2,250; Jun RP 1,500; Jul Mix B 2,250; Oct Mix B 2,250. G1: Feb Mix B 2,250; Mar kieserite 750; May Mix B 2,250; Jun RP 1,500; Aug Mix B 2,250; Nov Mix B 2,250. G2 as G1 but RP 1,750. G3 and G4: Feb Mix B 2,250; Mar kieserite 750; May Mix B 2,000; Jun RP 1,750; Aug Mix B 2,250; Nov Mix B 2,000. Mixtures remain the main nutrient source with RP and kieserite for selected blocks. Replants and supplies: 600 g CRF (20:6:14:3) plus 500 g RP in the planting hole, no more manuring for nine months. The 2026 programme (Agro 1/2026) and 2025 programme (Agro 1/2025) are in each block's detail.
 
-ROADS AND DRAINS (PA): Road grading 748.57 chains (text also quotes 784.57) of 1,190 chains budget at RM10 per chain; lateriting 196.03 of 200 chains at RM95; backhoe 856 hours (RM45); excavator 288 hours (RM90); roadside frond pruning 966 ha at RM2.50 per ha. Roads passable but hilly roads in PM15G2 and G3 need upgrading with motor grader, backhoe, laterite and crusher run; grading needed in PM14F1. 2026 road work not yet started. No drain desilting in 2025 (300 chains budget), no expenditure; drains flowing freely.
+LEAF ANALYSIS (Agro Table 10): N 2.59-2.80% (PM03C1 2.59 medium-low; PM05E 2.78-2.80 high); P 0.156-0.167% (medium-low in PM03C1, PM15G2 0.159, PM15G3 0.156); K 1.04-1.14%, satisfactory; Mg 0.23-0.28% (PM05E 0.23-0.24 medium-low, PM15G3 0.25 medium-low); Ca 0.52-0.65%; B 12.45-33.00 ppm, satisfactory. Palm appearance acceptable; Mg symptoms in the hilly areas improved since the last visit.
 
-REHABILITATION AREA PM15G3 (PA section 12): about 12 ha of hilly land; work since early 2025, about 5 ha still to complete at Dec 2025. Palms pruned and terrace paths sprayed, but bracken, jungle trees and bamboo between terraces are thick. Priorities: build access roads and paths, expedite pruning and removal of rotten bunches and oxidised loose fruit, then clear jungle trees, bamboo, VOPs and bracken systematically.
+WEEDING. PA circle and path spraying (Table 8, to July): 544.00 of 1,449.00 ha (3 rounds) = 1.13 rounds, 37.54%; all fields 1.00 round, PM15G 1.42; circles weed-free except PM15G1 and PM05E2 (due). Inter Pump with low-volume nozzle and Glyphosate alone; contractor RM36.00/ha/round; sprayers 5.00 ha per day at RM15.00/ha = RM75.00. Selective (Table 10): 910.00 of 1,449.00 ha = 1.88 rounds, 62.80%; 2.00 rounds everywhere except PM14F 1.66; mist blower with Trichlopyr (GARLON 250) and Ally; 4.50 ha per day at RM16.00/ha = RM75.00; contractor RM39.00/ha. Sporadic Stenochlaena palustris, VOP, Hedyotis and broadleaf remain; Stenochlaena in PM05E2 sprayed with ANSAR (MSMA) and GARLON, repeat every 3 months. Weeding cost RM114.02/ha, 51% of the RM225.00 annual budget. PA advice: selective weeding first, then circle spraying; GMD asked for very low-volume (CDA) nozzles with Glyphosate only.
+Agro (Table 12, to August): circle 655.00 of 966.00 ha programme to date (68%), PM03C 50%, PM05E 61%, PM14F 50%, PM15G 100%; inter-row 966.00 ha, 100%. Circle spraying deferred as weeds were manageable and pruning was prioritised. Regrowth of Clidemia hirta, Asystasia and grasses in P15G-1 to G-3, circle regrowth in C1, E1, E2; overgrown woody vegetation between terraces in PM15G-3 (removal started); VOPs in some circles and overgrown VOPs in inter-rows; epiphytes in E1 and E2.
 
-PRUNING (PA): 2025 progressive pruning 5,244 of 5,796 ha (90%); PM03C1, PM14F, PM15G 100%, PM05E 864 of 1,416 ha (61%). Q1 2026: 1,118 of 1,449 ha (77%): PM03C1 67%, PM05E 22%, PM14F and G 100%. Agro Jan 2026: PM05E only 26 of 118 ha (22%). Under-pruning with hanging dried fronds in PM05E1 and PM03C1; slight over-pruning in G4 corrective areas; frond stacking improved on flat land but not fully satisfactory.
+PRUNING. PA Table 15 (to July): progressive, 12 payments a year; 2,613.00 of 5,796.00 ha = 5.41 rounds, 45%: PM03C1 2.00 rounds 17%, PM05E 3.98 rounds 33%, PM14F 7.00 rounds 58%, PM15G 6.06 rounds 51%. Dried hanging fronds in parts of PM05E as harvesters were put on harvesting; PM05E1 severely under-pruned, about 52.00 of 92.00 ha needing corrective pruning at RM3.00 per palm, in progress. Cost RM48.55/ha, 47% of RM102.74. Agro Table 11 (to August): PM03C-1 110 of 440 ha (25%), PM05E 546 of 944 (58%), PM14F 1,312 of 1,312 (100%), PM15G 885 of 1,168 (76%); overall 73%, behind schedule; under-pruning only in isolated areas; frond stacking needs improvement, especially on terraces.
 
-HARVESTING (PA, Agro): 20 contractor workers, cutter-and-carrier with wheelbarrows; one mini tractor with highlift trailer serves PM14F and G; manual loading in PM03C and PM05E; FFB goes to Rompin Palm Oil Mill. EV Badang mechanised collection suggested. Harvester output March 2026 (Table 22): PM03C1 2.04 t per man-day at RM35 per t, RM71.40; PM05E 1.80 t at RM35, RM63.00 (below minimum wage); PM14F 4.10 t at RM40, RM164.00; PM15G 3.34 t at RM40, RM133.60. Rounds 2025 (target 24): PA average 15.32; C1 13, E 16, F 16.13, G 16.13 (Agro Table 28: 54% to 67% of target). Q1 2026 rounds: 5.50 (C1), 5.00 (E), 6.00 (F), 6.00 (G), average 5.63 against 6.0. PA says intervals under 15 days by March 2026. Agro monthly intervals 2025 mostly 18 to 28 days in F and G and 13 to 24 in C and E; Jan 2026 C 16-20, E 14-19, F 16-14 (as printed), G 20-22 days. Quality: platforms 100% to 95% ripe in G3; underripe bunches rejected by platform pre-check left in F3; unharvested bunches after corrective pruning in F3; oxidised loose fruit in circles near drains and boundary (rake circles). Harvesting cost 2025: RM795,820 = RM70.75 per t vs RM69.77 budget (contract 44.61, internal transport 15.43, external transport 10.72).
+PESTS AND DISEASES. Rats: PA Table 13 to July, PM14F 164 ha BUTIK G2 3.0 rounds, PM15G1, G2, G4 80 ha BUTIK G2 3.0 rounds, PM15G3 66 ha STORM 4.0 rounds, 310.00 ha in all; one bait per palm replaced until acceptance below 20%; minimal fresh damage; cost RM24.04/ha, 32% of RM75.88. Agro: no rat damage census done as of August 2026; damage under control by observation; one campaign in 2026, 42,160 palms: round 1 42,160 baits (100%), round 2 30,191 (72%), round 3 14,149 (34%), round 4 2,693 in G3 (6% overall). Bagworm: none; PA asks for beneficial plants (60% Cassia cobanensis, 20% Antigonon leptopus, 20% Turnera subulata). Ganoderma: PA has no census data and no treatment; Agro says incidence is under control, fallen suspected palms mainly older ones, census being carried out.
 
-CROP (PA Table 26, 2025): FFB 11,248.14 t vs budget 11,381 t (99%); 2024 10,791.41 t. Yield 23.29 t/ha vs 23.56 budget and 22.34 in 2024. CPO 1,567.90 t, OER 13.94% vs 19.00% budget and 17.08% in 2024; CPO 3.25 t/ha vs 4.48 budget. Kernel 552.16 t (4.91%). Jan-Mar 2026 (Table 27): 1,673.82 t against estimate 2,572 t (65%), 3.47 t/ha vs estimate 5.33 t/ha; year estimate 12,244 t (25.35 t/ha). Fields: PM03C1 185.72 t (3.38 t/ha vs est 5.45), PM05E 362.90 t (3.08 vs 5.40), PM14F 606.83 t (3.70 vs 5.49), PM15G 518.37 t (3.55 vs 5.03). Agro yield 2025 (2024) t/ha: C1 23.32 (25.62), E 18.73 (23.02), F 28.47 (23.88), G 21.14 (18.84); estate 23.29 (22.34), +4.3%. Agro Jan 2026 (Jan 2025): C1 1.17 (1.37), E 1.47 (1.46), F 1.46 (1.39), G 1.69 (0.90); estate 1.50 (1.26), +19%, still below expectation; focus on hilly areas. Yield-limiting factors named by Agro: extended harvesting intervals, fertiliser deviations, pruning delays, extensive rat attack in P14 and P15.
+COSTS (PA Table 20, January to July 2026, RM per tonne FFB): general charges 51.16 (budget 51.74); upkeep and cultivation 185.13 (103.76); harvesting and collection 75.07 (84.12); ex-estate cost 311.36 vs 239.62 budget, 30% above, mainly because crop was 37% below budget. Windfall tax 4.61, depreciation 6.01, amortisation 25.87; grand total 347.85 vs 273.44. Per tonne CPO RM1,984.18 ex-estate. General charges RM203,225.45 = RM420.76/ha vs RM673.54 budget (38% below); overspent items: staff medical 122% of budget, water 140%, upkeep labour quarters 163%, recruitment 124%, sundry 304% (GIS mapping and tree counting 518 ha at RM8.00/ha), upkeep office and building 195%, entertainment 128%. Upkeep and cultivation RM735,324 = RM1,522.40/ha vs RM1,350.64 budget: weeding 114.02, manuring 1,166.70, pests 24.47, roads 163.77, bridges 2.07, soil and water conservation 2.82, pruning 48.55. Roads (Table 14): grading 2,334.67 chains vs 2,300.00 annual; lateriting 450 chains budgeted, none done; backhoe 550 of 800 hours; roadside pruning 620 of 966 ha. Hilly roads in PM15G2 and G3 slippery; fill potholes with hardcore, laterite and crusher run. Capital: staff quarters furniture RM4,000 budgeted, not bought. Hilux AKL 1918 RM0.42 vs RM0.85 budget.
 
-PRODUCTION COST (PA Table 28, 2025): ex-estate RM193.10 per t FFB vs RM230.86 budget (16% lower): general charges 38.44 vs 60.18; upkeep and cultivation 83.90 vs 100.91; harvesting and collection 70.75 vs 69.77. PA text elsewhere quotes RM191.10.
+FIELD. Drains satisfactory, no stagnant water; plan desilting in low-lying PM05E and PM14F. Census and thinning RM2,734 budget, no work; runts and overgrown VOP remain. Boundary RM4,000 budget, no work; FFB theft remains a high risk (government tarmac road, Orang Asli settlement, tapping-right area). PM15G3 rehabilitation (12 ha): improved, harvester path weed-free, pruning done; still needs road access for tractors and lorries, frond stacking, removal of oxidised loose fruit, then clearing jungle trees, bamboo, VOP, broadleaf and bracken.
 
-VEHICLE (PA): one Toyota Hilux AKL 1918 (2016), RM2,147.42 monthly average, RM0.27 per km vs RM0.74 budget.
-
-RAINFALL (Agro Appendix 2, group record): 2023 157 rain days, 2,965 mm. 2025 monthly mm add to 2,739 mm (stated), stated 140 days though monthly days add to 155. 2024 stated 2,093 mm and 116 days but monthly entries add to 2,429 mm and 131 days (stated totals appear to omit December). Jan 2026 5 days, 34 mm.
-
-ADVICE AND OUTLOOK: PA: use GIS census density for fertiliser, add 4 harvesters, rehabilitate PM15G3, upgrade hilly roads, update pruning (PM05E, PM03C1), keep vigilant on rats and bagworm. Agro: finish 2026 manuring on schedule, keep intervals at 15 days or less, rat control per SOP, eradicate VOPs and bamboo, census and de-bole Ganoderma.
-
-DATA CAVEATS: rat damage Dec 2025 differs between PA and Agro; cost per t 193.10 vs 191.10; Ganoderma percentage and E2 hectares; baiting table hectares for F and G blocks appear swapped; soil and water conservation overspend; harvester counts 17 vs 20. See issues.
+PA CONCLUSIONS: performance improved in the period; focus on corrective pruning and harvester productivity through mechanisation. AGRO CONCLUSIONS: prioritise timely fertiliser application, harvesting intervals within limits and field upkeep; P&D censuses without fail; 2027 programme prepared.
 
 TOP 5 YIELD-LIMITING FACTORS (ranked by likely cost in lost crop)
-1. Long harvesting intervals: 15.32 rounds in 2025 vs 24 target (PA); intervals mostly 18 to 28 days in PM14F and PM15G in 2025 (Agro). Harvesters 17 vs 21 needed (Mar 2026). (PA 1/2026 · Agro 1/2026)
-2. Manuring late and behind: 2025 Mix B rounds up to 4 months late (completed Jan 2026); only 24% of the 2026 programme (168.15 of 689.49 mt) applied by Mar 2026. (Agro 1/2026 · PA 1/2026)
-3. Rat damage in PM14F and PM15G: Agro: 10.0 to 13.0% damage per block in Dec 2025 (PA says 8.94%); round-3 bait acceptance still 14% to 47%; no baiting Jan-Mar 2026. (Agro 1/2026 · PA 1/2026)
-4. Pruning behind in PM05E: PM05E pruned 61% in 2025 and 22% in Q1 2026; hanging dry fronds in PM05E1 and PM03C1. PM05E yield 18.73 t/ha in 2025 vs 23.02 in 2024 (-18.6%). (PA 1/2026 · Agro 1/2026)
-5. Hilly PM15G weak and overgrown: PM15G lowest yield at 21.14 t/ha in 2025; deficiency symptoms persist in hilly G3 and G4; bamboo, bracken and VOPs; about 5 ha of G3 rehabilitation left (Dec 2025). (Agro 1/2026 · PA 1/2026 s.12)
+1. Manuring late and behind programme: Agro: manuring deviations are the main yield limiter, delays up to 7 months. 2026: 60% (355.85 of 597.45 t) by Jul (PA); 89% by Aug 2026, Mix B round 3 pending in F and G (Agro). (Agro 2/2026 s.6.10 · PA 2/2026 s.6.2)
+2. Long, uneven harvesting intervals: Intervals up to 27 days (PM05E, Mar) and 28 days (PM14F, Jan), Jan–Aug 2026; PM05E 12.25 of 14.00 rounds to Jul 2026 owing to a harvester shortage. (Agro 2/2026 s.4.1 · PA 2/2026 s.7)
+3. Under-pruning in PM05E and PM03C1: PM05E1 severely under-pruned: about 52.00 of 92.00 ha need corrective pruning; PM05E 33% and PM03C1 17% of the year's pruning to Jul 2026. PM05E yield 8.12 t/ha (Jan–Aug 2026). (PA 2/2026 s.6.8 · Agro 2/2026)
+4. Hilly PM15G access and evacuation: Overnight bunches in P15G-3 (Sep 2026); PM15G3 rehabilitation (12 ha) still needs road access; slippery hilly roads in PM15G2 and G3. (Agro 2/2026 s.4.1 · PA 2/2026 s.12, 6.4)
+5. Medium-low leaf N, P and Mg: 2026 leaf analysis: N 2.59% (ML) in PM03C1; P ML in PM03C1, PM15G2 and PM15G3; Mg 0.23–0.24% (ML) in PM05E. (Agro 2/2026 Table 10)
 
 TOP 5 PA ISSUES (main matters raised in the latest PA report)
-1. Q1 2026 crop 65% of estimate: 1,673.82 t FFB vs 2,572 t estimate, Jan-Mar 2026 (3.47 vs 5.33 t/ha); all four fields below estimate. (PA 1/2026 Table 27)
-2. Short of harvesters, few rounds: 17 harvesters vs 21 required (Mar 2026); 15.32 rounds vs 24 in 2025; no mechanised infield collection (EV Badang suggested). (PA 1/2026)
-3. Pruning behind in PM05E and PM03C1: Q1 2026 pruning only 22% in PM05E and 67% in PM03C1; PM05E 61% in 2025; under-pruned palms with hanging dry fronds. (PA 1/2026)
-4. Pay below minimum wage: Manurers earn RM64.40/day and PM05E harvesters RM63.00/day, below the RM65.38 minimum wage; PA asks for a fair rate. (PA 1/2026)
-5. PM15G3 rehab and hilly roads: About 5 ha of PM15G3 rehabilitation still to do at Dec 2025; hilly roads in PM15G2 and G3 need upgrading; 2026 road work not started. (PA 1/2026 s.12, 6.4.5)
+1. Crop 37% below budget: 3,971.99 t FFB vs 6,287.00 t budget, Jan–Jul 2026 (8.22 vs 13.02 t/ha); Jan–Jul 2025 was 5,836.93 t. (PA 2/2026 s.8)
+2. Cost per tonne 30% over budget: RM311.36/t FFB vs RM239.62 budget, Jan–Jul 2026, mainly from the crop shortfall; manuring RM1,166.70/ha, 23% over (fertiliser 28% above budget). (PA 2/2026 s.9, 6.2)
+3. 2026 manuring delayed: 355.85 of 597.45 t applied (60%) by Jul 2026; first half only 79% done (330.30 of 416.40 t). (PA 2/2026 s.6.2)
+4. Severe under-pruning in PM05E1: About 52.00 of 92.00 ha need corrective pruning at RM3.00 per palm; estate pruning 45% (5.41 rounds) to Jul 2026. (PA 2/2026 s.6.8)
+5. Low harvester output: PM05E 1.55 and PM03C1 1.84 t/man-day (RM58.90 and RM67.92 a day), Jul 2026; PM05E 12.25 of 14.00 rounds; mechanised collection advised. (PA 2/2026 s.7)
 
-OPERATING COST PER TONNE FFB (RM/t), Jan–Dec 2025, from PA Report 1/2026, Tables 5, 6, 25, 28 (sections 5, 6, 7, 9) (actual / budget; * = worked out from report RM amounts / FFB tonnes)
-Harvest & collection: 70.75 / 69.77
-  - Contract harvesting & collection: 44.61 / 44.29
-  - Internal transport: 15.43 / 15.08
-  - External transport: 10.72 / 10.40
-Upkeep & cultivation: 83.90 / 100.91
-  - Weeding - selective/blanket spray: 4.73 / 4.91 *
-  - Weeding - circle spray: 3.30 / 4.54 *
-  - Manuring - labour: 3.70 / 7.16 *
-  - Manuring - material: 55.11 / 67.76 *
-  - Pest & disease - rat baiting: 2.41 / 2.23 *
-  - Pest & disease - others: 0.03 / 0.46 *
-  - Census & thinning out: 0.00 / 0.24 *
-  - Drains: 0.00 / 0.79 *
-  - Roads & bridges: 8.70 / 8.77 *
-  - Soil/water conservation: 2.61 / 0.28 *
-  - Boundaries/survey/fences: 0.08 / 0.14 *
-  - Pruning: 3.23 / 3.60 *
-General charges: 38.44 / 60.18
-  - Management & supervision: 26.14 / 33.81 *
-  - Labour & amenities: 7.43 / 8.36 *
-  - Other expenditure: 4.87 / 18.01 *
-Total operating cost: 193.10 / 230.86
+OPERATING COST PER TONNE FFB (RM/t), Jan–Jul 2026, from PA Report 2/2026, Tables 6, 7, 18, 19, 20 and Appendix 1 (sections 5–9) (actual / budget; * = worked out from report RM amounts / FFB tonnes)
+Harvest & collection: 75.07 / 84.12
+  - Contract harvesting & collection: 48.63 / 55.15
+  - Internal transport: 15.94 / 17.04
+  - External transport: 10.50 / 11.93
+Upkeep & cultivation: 185.13 / 103.76
+  - Weeding - selective/blanket spray: 8.94 / 5.24 *
+  - Weeding - circle spray: 4.93 / 4.84 *
+  - Manuring - labour: 0.00 / 0.32 *
+  - Manuring - material: 132.80 / 65.64 *
+  - Manuring - contract: 9.03 / 7.04 *
+  - Manuring - leaf sampling: 0.03 / 0.02 *
+  - Pest & disease - rat baiting: 2.92 / 3.40 *
+  - Pest & disease - others: 0.05 / 0.24 *
+  - Census & thinning out: 0.00 / 0.25 *
+  - Roads: 19.92 / 11.31 *
+  - Bridges & culverts: 0.25 / 0.46 *
+  - Soil/water conservation: 0.34 / N/A *
+  - Boundaries/survey/fences: 0.00 / 0.37 *
+  - Pruning: 5.90 / 4.60 *
+General charges: 51.16 / 51.74
+  - Exec. salaries & allowance: 26.64 / 19.39 *
+  - Bonus & gratuity: 4.08 / 5.75 *
+  - Staff quarters: 0.10 / 1.57 *
+  - Staff medical: 1.66 / 0.86 *
+  - Visiting & head office charges: 1.70 / 1.12 *
+  - Paid leave / vacation leave pay: 2.51 / 4.11 *
+  - Electricity: 0.92 / 0.93 *
+  - Upkeep labour quarters: 1.70 / 0.66 *
+  - Recruitment: 5.76 / 2.94 *
+  - Quit rent & education cess: 0.00 / 10.19 *
+  - Stationery / printing: 1.10 / 0.94 *
+  - Upkeep office & building: 1.46 / 0.47 *
+  - MSPO & RSPO: 0.47 / 1.49 *
+  - Other (6 items): 3.06 / 1.31 *
+Total operating cost: 311.36 / 239.62
 
 FFB PRODUCTION (tonnes, whole estate, as printed in the reports)
 2024 (Jan–Dec): 10,791.41 t (PA Report 1-2026 Table 26, last-year column)
 2025 (Jan–Dec): 11,248.14 t (PA Report 1-2026 Table 26 (23.29 t/ha on 483 ha))
-2026 Jan–Mar: 1,673.82 t (PA Report 1-2026 Table 27 block sum (C1 185.72, E 362.90, F 606.83, G 518.37); report text says 1,673.83)
+2026 Jan–Jul: 3,971.99 t (PA Report 2/2026 Table 19 (actual to date, as of July 2026))
 
 BLOCK DETAIL (everything the latest reports say per block)
 ESTATE-WIDE FIELD NOTES
-[manuring] 2025 programme (Jan–Dec 2025): Agro: Mixture B 581.4 t programme, 563.4 delivered, 581.40 applied (100%); CIRP/ARP 109.65 (100%); Kieserite 43.7 (100%); completed Jan 2026 after manpower-related delay. PA: 734.75 t scheduled, 716.75 t delivered column, 624.95 t applied = 85.06% (PA text says 716.75 t, 85%); delay mainly late delivery; cost RM1,369.57/ha vs RM1,765.17 (22% lower), labour RM86.24/ha (49% below), material 20% below. (Agro 1/2026)
-[manuring] 2025 delays (Agro Table 8): Mix B round 1: planned Jan, done Feb to May (up to 4 months late; some 3 months); round 2: planned Apr, done May to Aug (up to 4 months); round 3: planned Jul, done Oct-Nov (3-4 months). Certain blocks 2-3 months late (blocks not named in the extract). (Agro 1/2026)
-[manuring] 2025 monthly applied (t, PA Table 12): Jan 16.00 (Mix B); Apr 0.40 (borate); May 57.55; Jun 49.50 (1st half 123.45 t = 27.94% of 441.85 required); Jul 13.40; Aug 107.0 (97.70 Mix B + 9.25 RP, split uncertain); Sep 62.40; Oct 114.65 (76.20 Mix B, 26.90 KIE, 11.55 RP); Nov 127.75 (115.35 Mix B, 7.40 KIE, 5.00 RP); Dec 76.35 Mix B = 624.95 t. Monthly delivered/required columns are garbled in the extract. (PA 1/2026)
-[manuring] 2026 progress Jan–Feb 2026: Mix B 518.19 t programme, 89.3 delivered, 13.75 applied (3%); Mix A 31.8, CIRP/ARP 74.1, KIE 33.6, NK1 31.8: none delivered or applied. Limited progress as the estate completed 2025 carry-over. (Agro 1/2026)
-[manuring] 2026 progress to Mar 2026 (PA Table 13): Mix B 518.19 t required, 132.45 applied (26%); Mix A 31.80, nil (0%); ARP/CIRP 74.10, nil (0%); KIE 33.60 required, 18.05 received, 18.85 applied as printed (56%); NK1 31.80 required, 14.95 received, 16.85 applied (53%, balance stock 14.95); total 689.49 t, 168.15 t applied = 24%. PA: progress acceptable. (PA 1/2026)
-[manuring] Method and productivity: Surface broadcast throughout, wheelbarrow, bucket on terraces. 28 bags/man-day at 2.0 kg dose, RM2.30/bag = RM64.40/day, below the minimum wage RM65.38/day; PA advises a fair rate. Agro: use standard pre-measured containers. Manuring workers 5 vs 5 required. Agro 1/2025: fertiliser store acceptable; 2024 programme: 18 t of Compact B left over (563.5 of 581.4 t, 97%) due to Dec 2024 weather and labour. (PA 1/2026)
-[spraying] Weeding 2025 cost and method: Weeding RM187.07/ha vs RM222.67 (84%): selective RM110.23/ha, circle RM76.84/ha. Circle CKS low-volume, 200 L/ha with 150 mL glyphosate in 18 L; selective 10 L mist blower 50 L/ha with 250 mL Triclopyr (Ranger) and 30 g Metsulfuron methyl (Canyon). Contractor RM36 (circle) / RM39 (selective) per ha, worker RM15/ha, 5.0-6.0 ha per man-day, RM75-90/day. PA/Group MD: low-volume Inter Pump or CDA with glyphosate would improve productivity; do selective first then circle. (PA 1/2026)
-[spraying] Weeding totals: 2025: circle 1,276 ha of 1,449 ha = 2.6 rounds (88%); selective 1,139 ha = 2.4 rounds (79%). Mar 2026: circle 173 ha = 0.3 round (12%); selective 483 ha = 1 round (33%). One circle round may be used for VOP and Stenochlaena eradication (contact herbicide e.g. sodium chlorate, high-volume nozzle). Agro: weeding slower than expected; circle spraying overdue in all blocks in Jan 2026; four rounds completed in F and G circle only. (PA 1/2026)
-[spraying] Epiphytes, VOPs, bamboo: Large epiphytes poisoned, removal ongoing; VOPs in hilly and rehabilitated parts (F3, G4); wild bamboo in terraces of rehabilitated sections: continue eradication where it blocks access (Agro 4.4.8-4.4.10). (Agro 1/2026)
-[pests] Rat and pest summary 2025: Estate rat census Dec 2025 8.94% (143 of 1,600 palms, 8 blocks) PA; pest and disease cost RM56.77/ha (89% of RM63.31); two campaigns of 3 rounds across 310 ha, baiting RM56.02/ha (RM27,060). Bagworm: no signs (PA). No baiting as of Mar 2026; census every 3 months. (PA 1/2026)
-[other] Area (Mar 2026): Estate title 518 ha: planted/mature 483.00 ha (C1 55, E 118, F 164, G 146); 5.00 ha plantable vacant (ravine) and 30.00 ha unplantable hilly/rocky vacant. Drone/GIS census complete (PA); area statement unchanged. (PA 1/2026)
-[other] Estate yield 2025 (Jan–Dec 2025): 11,248.14 t FFB = 23.29 t/ha vs budget 11,381 t (23.56 t/ha) = 99%; 2024 10,791.41 t = 22.34 t/ha (+4.3%). CPO 1,567.90 t (13.94% vs 19.00% budget); kernel 552.16 t (4.91%). Jan-Mar 2026: 1,673.82 t = 3.47 t/ha, 65% of estimated 2,572 t (PA text 2,577 t; 5.33 t/ha). Jan 2026 yield 1.50 t/ha vs 1.26 in Jan 2025 (+19%), 'below expectation' (Agro). 2025 average harvest rounds 15.32 vs 24 required; average 2026 5.63 rounds in Q1. (PA 1/2026)
-[other] Yield-limiting factors (Agro): Extended harvest intervals (harvester shortage), manuring deviations, delayed pruning, extensive rat attack particularly in P14 and P15. Estate not meeting 24 rounds a year (15.32 in 2025). Hilly areas need most attention. (Agro 1/2026)
-[other] Labour (Mar 2026): 29 workers vs 35 required (+3 on 26 at last visit; 23 the previous month): harvesters 17 vs 21, drivers/loaders 3 vs 5, weeding 2 vs 2, manuring 5 vs 5, other 2 vs 2. 20 harvesters incl. drivers/loaders = 1 per 24 ha (needs 4 more; target 1 per 20 ha), no infield mechanisation; EV Badang suggested. All work by one contractor, Lee Kok Yong, 29 workers vs 32 required (-3). Worker ratio 1 per 17 ha (target 1 per 14). (PA 1/2026)
-[other] Staffing: Estate Manager Mr Asuraja (joined Mar 2026, also manages Darabif); Assistant Manager in charge En Mohd Bukhari Wahab transferring to Darabif on 18 Apr 2026, no replacement; Field Supervisor En Muhammad Zulfaizul joined 16 Mar 2026; a Trainee Field Conductor resigned Dec 2025. Establishment: 1 manager, 2 field supervisors, 1 clerk, security guard. (PA 1/2026)
-[other] Costs 2025 (Jan–Dec 2025): Cost of production RM193.10/t FFB (table) vs RM230.86 budget, 16% lower (PA text RM191.10): general charges RM38.44/t, upkeep RM83.90, harvesting RM70.75. General charges RM895.30/ha (RM432,427.64) vs RM1,418.06, 37% below. Upkeep RM1,953.95/ha vs RM2,376.90. Harvest and collection RM70.75/t vs RM69.77 (+1.40%): contract RM44.61, internal transport RM15.43, external RM10.72. Overspent lines: labour recruitment RM7,354 (24%), interest RM640 (21%). (PA 1/2026)
-[other] Upkeep lines 2025 (RM/ha): Weeding RM187.07/ha; manuring RM1,369.57; pests RM56.77; drains nil (budget RM18.67, 300 chains of 5x4x3 ft not desilted, drainage free-flowing); roads RM202.66 (98% of 206.75); soil/water conservation RM60.82 (budget 6.56); boundary RM1.83; pruning RM75.23 (84.83); census/thinning nil (budget 5.66). (PA 1/2026)
-[other] Roads 2025: Grading 748.57 chains of 1,190 budgeted (66%; PA text 784.57), RM10/chain; lateriting/gravelling 196.03 of 200 chains at RM95; backhoe 856 h at RM45; excavator 288 h at RM90; roadside frond pruning 966 ha, 2 rounds at RM2.50/ha. 2026 road work not started; complete grading in the first half. Estate borders government tarmac road and tapping-right area: watch for FFB theft. (PA 1/2026)
-[other] Rainfall (Agro Appendix 2): 2025: 140 rain days, 2,739 mm (2024: 116 days, 2,093 mm); Jan 2026 5 days, 34 mm. Heavy rain restricted hilly access in 2025. (Agro 1/2026)
-[other] Vehicle and capital: Toyota Hilux AKL 1918, running RM0.27/km vs RM0.74 budget. Capital budget RM4,000 (new staff quarters furniture) not spent. (PA 1/2026)
+[manuring] 2026 manuring to Jul 2026 (PA): PA Table 11: programme 597.45 t for 2026; delivered 453.25 t; applied 355.85 t = 60% of the year. First half: 416.40 t required, 330.30 t applied = 79%, so the programme is delayed. Jan Mix B 13.75 of 82.00 t (17%); Feb Mix B 91.00 of 44.70 t (204%), Mix NK1 16.85 t required, none applied; Kieserite 18.05 of 33.60 t (54%); Mar Mix B 27.70 of 28.15 t (98%); Apr Mix B/Comp B 79.40 of 50.20 t (158%); May Mix B 35.00 of 41.80 t (84%), Mix A 16.85 of 16.85 t (100%), RP 7.50 t; Jun RP 41.05 of 74.10 t (55%), Mix B 28.15 t required, none applied; Jul RP 25.55 t. Still to come: Aug Mix B 80.00 t, Sep Mix A 14.95 t and Mix B 28.15 t, Nov Mix B 57.95 t. (PA 2/2026)
+[manuring] 2026 manuring to Aug 2026 (Agro): Agro Table 7: Mixture B programme 355.00 t, delivered 380.55, applied 298.10 (78%); Mixture A 16.85 t, 100%; CIRP/ARP 74.10 t, 100%; Kieserite 33.60 t, 100%; NK1 16.85 t (31.80 delivered), 100%. Overall 89% of the programme. Only the third Mixture B round (Aug 2026) is pending, in Block F and Block G (all sub-blocks), still in progress in Sep 2026. Delays mainly from limited workers and fertiliser delivery problems earlier in the year. (Agro 2/2026)
+[manuring] Method, productivity and cost (PA): Surface broadcasting with wheelbarrow distribution, as at the last visit; no manuring during the visit and applied fertiliser not visible after heavy rain. Worker productivity (Table 12): 1.50 kg/palm 25 bags per man-day at RM2.70 per bag = RM67.50/day; 2.00 kg/palm 30 bags at RM2.30 = RM69.00/day (minimum wage RM65.38). Cost RM1,166.70/ha for 7 months, 23% above the seasonal budget (RM950.59), mainly because fertiliser cost 28% more than budgeted. (PA 2/2026)
+[manuring] Yield link (Agro): Agro 6.10: large deviations from the manuring programme are the significant yield-limiting factor, especially in Insan Jaya; manuring reportedly incomplete in the last couple of years with delays of up to 7 months. (Agro 2/2026)
+[spraying] Circle and path spraying to Jul 2026 (PA): PA Table 8: programme 1,449.00 ha (3.0 rounds); done 544.00 ha = 1.13 rounds, 37.54%. All fields 1.00 round, PM15G 1.42 rounds. Circles generally weed-free except PM15G1 and PM05E2 (due). Inter Pump with low-volume nozzle, Glyphosate alone. Contractor rate RM36.00/ha/round. Sprayers 5.00 ha per man-day at RM15.00/ha = RM75.00/day. (PA 2/2026)
+[spraying] Selective spraying to Jul 2026 (PA): PA Table 10: programme 1,449.00 ha (3.0 rounds); done 910.00 ha = 1.88 rounds, 62.80%. All fields 2.00 rounds except PM14F 1.66. Mist blower with Trichlopyr (GARLON 250); kills noxious broadleaf without harming soft grasses. Sprayers 4.50 ha per man-day at RM16.00/ha = RM75.00/day; contractor RM39.00/ha/round. Inter-row acceptable with soft grasses and patches of Nephrolepis; sporadic Stenochlaena palustris, VOP, Hedyotis and broadleaf need spraying next rounds. Weeding cost RM114.02/ha for 7 months, 51% of the RM225.00 annual budget. (PA 2/2026)
+[spraying] Spraying to Aug 2026 (Agro): Agro Table 12: circle 655.00 of 966.00 ha programme to date (68%), behind schedule; inter-row 966.00 of 966.00 ha (100%). Circle spraying deferred as weeds manageable and pruning prioritised; Block G circle round completed by the visit. Ground conditions under control; VOPs in some circles and overgrown VOPs in some inter-rows, to be removed promptly; in flat areas keep inter-row grasses down for harvesting and evacuation. (Agro 2/2026)
+[pests] Rats: PA: one round of rat baiting covered 310.00 ha by Jul 2026 (Table 13: PM14F 164 ha BUTIK G2 3.0 rounds; PM15G1, G2, G4 80 ha BUTIK G2 3.0 rounds; PM15G3 66 ha STORM 4.0 rounds); 1 second-generation bait per palm, replaced 3-4 rounds until acceptance below 20%; minimal fresh damage; census should be every 3 months, bait when damage exceeds 10%; cost RM24.04/ha, 32% of RM75.88 annual budget. Agro: no rat damage census conducted as of Aug 2026; damage under control by observation; one baiting campaign in 2026 (Table 13 total 42,160 palms: R1 42,160 baits 100%, R2 30,191 72%, R3 14,149 34%, R4 2,693 6%; no 2nd campaign). (PA 2/2026 · Agro 2/2026)
+[pests] Bagworm: PA: no infestation and no treatment needed; stay vigilant. Plant beneficial predator host plants: 60% Cassia cobanensis, 20% Antigonon leptopus, 20% Turnera subulata, starting at 200 m per clump and reducing to 50 m. (PA 2/2026)
+[pests] Ganoderma: PA: no census data and no treatment. Agro: incidence generally under control with no significant increase; fallen palms suspected of Ganoderma mainly among older palms; fruiting bodies photographed; a census is now being carried out and should guide control; Agro 6.12 says infection was detected and needs a systematic census. (PA 2/2026 · Agro 2/2026)
+[pests] Cost: Pests and diseases RM24.47/ha for 7 months, 30% of the annual budget (RM81.22). (PA 2/2026)
+[harvesting] Harvesting system and labour (PA): 21 harvesters plus 3 mechanised FFB infield collection drivers = 24, ratio 1 harvester to 20 ha, sufficient. Cutter and carrier system with wheelbarrows to the field platform. PM14F and PM15G: mini tractor with highlift trailer to the lorry bin on the main road; PM03C and PM05E: FFB loaded manually onto the lorry; all to Rompin Palm Oil Mill. July: 2.00 rounds in all fields except PM05E 1.50; 14.50-15.00 rounds to date vs 14.00 required; intervals delayed as some fields exceeded 15 days. (PA 2/2026)
+[harvesting] Harvesting cost to Jul 2026 (PA): PA Table 18: contract harvesting and collection RM48.63/t (budget to date 55.15); internal transport 15.94 (17.04); external transport 10.50 (11.93); total RM75.07/t vs RM84.12 budget to date and RM74.04 annual budget (1% above annual). (PA 2/2026)
+[harvesting] Intervals (Agro): Intervals inconsistent Jan-Aug 2026 with several fields above the recommended 10-15 days, mainly from insufficient workers; PM05E 27 days in March and PM14F 28 days in January. Agro 6.9: on cumulative rounds, the yield decline appears to come mainly from seasonal trends or other reasons rather than widespread harvesting delays. (Agro 2/2026)
+[pruning] Progressive pruning 2026: PA Table 15 (to Jul): 12 payments per year; programme 5,796.00 ha, done 2,613.00 ha = 5.41 rounds, 45%. Corrective pruning in PM05E1 at RM3.00 per palm; cost RM48.55/ha, 47% of the RM102.74 annual budget. Agro (to Aug): 73% of the programme, behind schedule, mainly limited workers as harvesting was prioritised; under-pruning only in isolated areas; over-pruning under control; frond stacking needs improvement, especially on terraces. (PA 2/2026 · Agro 2/2026)
+[nutrients] Leaf analysis 2026 (Agro Table 10): N 2.59-2.80% (PM05E high, PM03C medium-low); P 0.156-0.167% (PM03C, PM15G2, PM15G3 medium-low); K 1.04-1.14% (satisfactory); Mg 0.23-0.28% (PM05E medium-low); Ca 0.52-0.65%; B 12.45-33.00 ppm (satisfactory). Palm appearance acceptable with deficiency symptoms in a limited number of palms; Mg symptoms in hilly areas improved since the last visit. (Agro 2/2026)
+[field] Area and census: 483.00 ha all mature; title 518.00 ha. PA: 35.00 ha unplantable. Agro: 5.00 ha plantable vacant (ravine) and 30.00 ha unplantable (hilly and rocky). Palm census 65,688 palms, SPH 136, unchanged (Agro Table 5); drone census planned to update palm density; Agro says census data not yet updated for fertiliser requirements. Replanting of the 5 ha not yet done (tender underway, PA); land preparation before the monsoon and planting by year end (PA). (PA 2/2026 · Agro 2/2026)
+[field] Roads and bridges (PA Table 14): Road grading 2,334.67 chains to Jul vs 2,300.00 annual budget at RM10.00/chain; lateriting 450.00 chains budgeted at RM95.00, none done; backhoe 550.00 hours vs 800.00 budget at RM50.00/hour; roadside pruning 620.00 of 966.00 ha (64%) at RM2.50/ha. Potholes soggy and slippery after rain: fill with 4 x 6-inch hardcore, laterite, then crusher run. Roads and bridges RM165.84/ha, 63% of the RM262.83 budget. (PA 2/2026)
+[field] Drains, thinning, boundary: Drains satisfactory, no stagnant water even after heavy rain; no desilting done or budgeted; schedule desilting for low-lying PM05E and PM14F next budget. Census and thinning: budget RM2,734.00 (RM5.66/ha), no work; runt palms and overgrown VOP still to thin. Boundary, survey and fences: RM4,000.00 budgeted, no work by Jul 2026; estate borders the government tarmac road, the Orang Asli settlement and the tapping-right area, FFB theft remains a high risk. (PA 2/2026)
+[other] Capital and vehicles (PA): Capital: new furniture for staff quarters RM4,000.00 budgeted, nothing bought by Jul 2026. Toyota Hilux AKL 1918 (06/2016): RM3,050.00 spent vs RM14,882.00 budget; 7,300 running vs 17,500 budget; RM0.42 vs RM0.85 budget, 51% below. (PA 2/2026)
 
 BLOCK P03C1 (55.0 ha, planted 2003, Mature)
-Spraying progress (Jan–Mar 2026):
-  - Circle spraying: 33% — 55.00 ha, 1 round (PA 1/2026)
-  - Selective / inter-row: 33% — 55.00 ha, 1 round (PA 1/2026)
-Manuring progress:
-  - 2024 programme deviation (Agro 1/2025): Mix B round 2 (2024) in C1 3-5 months late. (Agro 1/2025)
+Spraying progress (PA to Jul 2026 (of year) · Agro to Aug 2026 (of programme to date)):
+  - Circle · PA: 33.33% — 55 of 165 ha · 1.00 round (PA 2/2026)
+  - Selective · PA: 66.67% — 110 of 165 ha · 2.00 rounds (PA 2/2026)
+  - Circle · Agro: 50% — 55 of 110 ha to date (Agro 2/2026)
+  - Inter-row · Agro: 100% — 110 of 110 ha to date (Agro 2/2026)
 Spraying & weeding:
-  - Weeding 2025 (Jan–Dec): 110 ha done of 165 ha programmed (3 rounds) = 2 rounds, 67% (PA). Agro round 1/2/3 (%): 100/100/-. | 165 ha done of 165 ha programmed (3 rounds) = 3 rounds, 100% (PA). Agro round 1/2/3 (%): 100/100/100. (PA 1/2026)
-  - Notes: Circle and inter-row only 2.0 circle rounds in 2025; Agro: three inter-row rounds completed only in P03C. Delayed 2025 programme in P03C and P05E completed by Mar 2026 (PA). (PA 1/2026)
+  - Weeding observations (Aug 2026): Agro: circle and inter-row condition Good in C1. Weed regrowth in palm circles where the first circle round was done earlier, including C1; follow-up spraying needed. (Agro 2/2026)
+Fertiliser programme (next year) 2027:
+  - C1 (55 ha): Feb Mix A 2,250 g; May Mix A 2,250 g; Jun RP 1,500 g; Aug Mix A 2,000 g; Nov Mix A 2,000 g. (Agro 2/2026)
+  - Note: Source: Agro 2/2026 Appendix 1, 2027 programme (kg/palm converted to g/palm), read from the rendered table; * = subsurface method, otherwise surface. The shared appendix prints C1 (55 ha) under the Darabif P03 list and E1/E2 under P05; hectares match Insan Jaya PM03C1 and PM05E1/E2. F1-F4 August cells are blank. Specs: Mix B 45% SOA, 0% RP, 40% MOP, 14% KIE, 1% BOR; Mix A 45% SOA, 0% RP, 40% MOP, 15% KIE; RP 28-30% P2O5; KIE 27% MgO. For replanted areas and newly supplied palms: 600 g CRF (20:6:14:3) and 500 g RP in the planting hole, no further manuring until nine months after planting. (Agro 2/2026)
 Fertiliser programme (this year) 2026:
   - C1 (55 ha): Feb NK1 2,000 g; May Mix A 2,000 g; Aug Mix A 2,000 g; Oct NK1 2,000 g = 8,000 g/palm/year (computed). (Agro 1/2026)
   - Note: Source: Agro 1/2026 Appendix 1 (kg/palm converted to g/palm), surface broadcast unless marked. Months read from the printed column positions; F1-F4 later-round months are uncertain (the F1/F4 string has one dash fewer than the 2025 table, F2/F3 are given as a sequence). The row printed as C1 in the appendix sits under the Darabif block list but its 55 ha matches Insan Jaya PM03C1 (Mix A 31.8 t and NK1 31.8 t on the 2026 programme). Estate programme tonnage: Mix B 518.19, Mix A 31.8, CIRP/ARP 74.1, KIE 33.6, NK1 31.8 = 689.49 t (PA). Specs: Mix B 45% SOA, 0% RP, 40% MOP, 14% KIE, 1% BOR; Mix A 45% SOA, 0% RP, 40% MOP, 15% KIE; NK1 50% SOA, 50% MOP; RP 28-30% P2O5; KIE 27% MgO. Programme unchanged for Insan Jaya. (Agro 1/2026)
 Fertiliser programme (previous year) 2025:
   - C1 (55 ha): Jan Mix B 2,250 g; Apr Mix B 2,250 g; Jun RP 1,500 g; Jul Mix B 2,250 g; Oct Mix B 2,250 g = 10,500 g/palm/year (computed). (Agro 1/2025)
   - Note: Source: Agro 1/2025 Appendix 1 (kg/palm converted to g/palm); program unchanged from the plan, surface broadcast unless sub-soil. Months from column positions; the C1 row is printed under the Darabif list but carries 135.42 acres (= 55 ha). Mix B 45% SOA, 0% RP, 40% MOP, 14% KIE, 1% BOR. 2025 completion: delays of 2-3 months in some blocks; programme completed Jan 2026 (Agro). (Agro 1/2025)
-Pests & diseases:
-  - Ganoderma census Dec 2025: C1: 55.00 ha, 136 SPH, 7,480 palms, 73 palms affected, printed 0.010 (computed 73/7,480 = 0.98%). (PA 1/2026)
 Yield:
-  - Yield by year: 2023: 21.74 t/ha; 2024: 25.62 t/ha; 2025 (Jan-Dec 2025): 23.32 t/ha, variance -9.0% on 2024 (55 ha). (Agro 1/2026)
-  - Jan 2026 vs Jan 2025: 1.17 t/ha in Jan 2026 vs 1.37 t/ha in Jan 2025 (-14.6%). (Agro 1/2026)
-  - Jan-Mar 2026 vs estimate: Actual 185.72 t = 3.38 t/ha vs estimate 300.00 t (5.45 t/ha); full-year 2026 estimate 1,270.00 t = 23.00 t/ha. (PA 1/2026)
-  - Jan-Feb 2025 vs 2024: 2.60 t/ha as of Feb 2025 vs 4.53 t/ha as of Feb 2024 (-42.6%). (Agro 1/2025)
-  - Harvest rounds 2025: 13 rounds cumulative to Dec 2025 = 54% of the 24-round target (Agro). (Agro 1/2026)
-  - Remark: Agro: declines recorded in P05E and P03C1 in 2025; PA: P03C1 recorded the lowest harvest rounds (13) and 5.50 rounds in Q1 2026. (Agro 1/2026)
+  - Jan–Aug 2026 vs Jan–Aug 2025: 10.32 t/ha as at August 2026 vs 14.25 t/ha in 2025 (-28%); 55 ha. (Agro 2/2026)
 Harvesting:
-  - Harvest interval Jan 2025–Jan 2026: Jan-25 23; Feb 23; Mar 23; Apr 24; May 14; Jun 20; Jul 25; Aug 22; Sep 17; Oct 24; Nov 6-16; Dec 22; Jan-26 16-20 (Agro 1/2026)
-  - Rounds Dec 2025 and Mar 2026: Dec 2025: 1.00 round in the month, 13.00 rounds to date (of 24). Mar 2026: 2.00 rounds in the month, 5.50 rounds to date (budget 6.0). (PA 1/2026)
-  - Harvester output (Mar 2026): Rate RM35.00/t; 2.04 t per man-day; average earning RM71.40 per man-day. (PA 1/2026)
-  - Interval status Jan 2026: Clearly above the 15-day standard (shortage of harvesters); manual loading direct onto lorry to Rompin Palm Oil Mill. (Agro 1/2026)
-  - Rounds Feb 2025: 2.50 rounds (63% of target). (Agro 1/2025)
+  - Harvest rounds 2026: PA Table 17: 2.00 rounds in Jul 2026, 14.50 rounds to date (requirement 14.00), interval 12-16 days in July. Agro Table 22: 16.50 rounds to Aug 2026 = 103% of target. (PA 2/2026 · Agro 2/2026)
+  - Harvest interval Jan–Aug 2026: Jan 15-20; Feb 17-24; Mar 19-19; Apr 13-13; May 12-12; Jun 12-16; Jul 12-16; Aug 15-16 days (Agro Table 9). Recommended 10-15 days. (Agro 2/2026)
+  - Harvester output (Jul 2026): Rate RM38.00 per tonne; 1.84 t per man-day; average earning RM67.92 per man-day. PA: productivity low, resulting in low income; mechanised infield collection (electric vehicle) advised. (PA 2/2026)
+  - Evacuation: FFB loaded manually directly onto the lorry, then transported to Rompin Palm Oil Mill. (PA 2/2026)
 Pruning:
-  - Progressive pruning: 660 ha of 660 ha programmed = 100% (Dec 2025). | First 2026 round: 55 ha of 55 ha = 100%. | 3-round programme to date 165 ha, completed 110 ha = 67%; annual programme 660 ha. (Agro 1/2026 · PA 1/2026)
-  - Condition: Under-pruned with hanging dried fronds (PA photo 16); Agro 1/2025: boundary palms under-pruned, to be rechecked. (PA 1/2026)
+  - Progressive pruning 2026: PA Table 15 (to Jul): programme 660.00 ha (12 rounds), done 110.00 ha, 2.00 rounds, 17%. Agro Table 11 (to Aug): programme to date 440.00 ha, done 110.00 ha, 25%, the lowest in the estate. (PA 2/2026 · Agro 2/2026)
+  - Condition (Agro): Pruning Good; sanitation Good. (Agro 2/2026)
+Nutrients:
+  - Leaf analysis 2026 (C1): N 2.59 ML; P 0.157 ML; K 1.04 N; Mg 0.27 N; Ca 0.53 N; B 12.45 N. Agro: nitrogen medium-low, PM03C requires closer attention; P medium-low warrants monitoring. (Agro 2/2026)
 Field:
-  - Palm census: C1 55 ha, 7,480 palms, SPH 136. Block 55 ha. GIS palm census by PARAS completed (PA Mar 2026): use for fertiliser needs. (Agro 1/2026)
-  - Age: Planted 2003 (block name 2003/C1). Estate: 64% prime mature and 36% old palms (Agro 1/2025); palm ages 11 to 23 years, no replanting (Agro 1/2026). (Agro 1/2025)
+  - Palm census: 55.00 ha, 7,480 palms, SPH 136 (Agro Table 5, unchanged). PA Table 2 blocking system prints SPH 126. (Agro 2/2026 · PA 2/2026)
+  - Planting: Field 2003C (planted 2003). (Agro 2/2026)
 
 BLOCK P05E (118.0 ha, planted 2005, Mature)
-Spraying progress (Jan–Mar 2026):
-  - Circle spraying: 33% — 118.00 ha, 1 round (PA 1/2026)
-  - Selective / inter-row: 33% — 118.00 ha, 1 round (PA 1/2026)
-Manuring progress:
-  - 2024 programme deviation (Agro 1/2025): Mix B round 1 (2024) in E1 3-5 months late. (Agro 1/2025)
-  - Sub-soil: E1 and E2 are on a sub-soil Mix B programme (9,000 g in Jan, both 2025 and 2026); 2025 first round was pending at Mar 2025 (Agro 1/2025). (Agro 1/2026)
+Spraying progress (PA to Jul 2026 (of year) · Agro to Aug 2026 (of programme to date)):
+  - Circle · PA: 33.33% — 118 of 354 ha · 1.00 round (PA 2/2026)
+  - Selective · PA: 66.67% — 236 of 354 ha · 2.00 rounds (PA 2/2026)
+  - Circle · Agro: 61% — 144 of 236 ha to date (Agro 2/2026)
+  - Inter-row · Agro: 100% — 236 of 236 ha to date (Agro 2/2026)
 Spraying & weeding:
-  - Weeding 2025 (Jan–Dec): 236 ha done of 354 ha programmed (3 rounds) = 2 rounds, 67% (PA). Agro round 1/2/3 (%): 100/100/-. | 354 ha done of 354 ha programmed (3 rounds) = 3 rounds, 100% (PA). Agro round 1/2/3 (%): 100/100/-. (PA 1/2026)
-  - Jan 2026 (Agro): Only block where 2026 inter-row weeding had started (100% of round 1) because the 4th round from 2025 was incomplete; no circle progress anywhere. (Agro 1/2026)
-  - Weeds and epiphytes: Large epiphytes in E1 and E2: poisoning done and removal ongoing; Clidemia hirta in E1; Stenochlaena to remove (photo 8). Agro 1/2025: over-spraying in E2 (soft grasses eradicated). (Agro 1/2026)
+  - Weeding observations: PA: circles generally weed-free except PM05E2, due for spraying; broadleaf weeds quite thick in PM05E; Stenochlaena sprayed with ANSAR (MSMA) and GARLON (Trichlopyr) and to be sprayed in PM05E2, repeat every 3 months; broadleaf weeds sprayed with Garlon by mist blower in PM05E2; circle sprayed during inter-row spraying, grasses still to be sprayed in PM05E2. Agro: circle Good; inter-row Good/Fair with epiphytes in E1 and E2; circle weed regrowth in E1 and E2 after the first round. (PA 2/2026 · Agro 2/2026)
+Fertiliser programme (next year) 2027:
+  - E1 (92 ha): Jan Mix A 8,000 g (subsurface*); Mar KIE 750 g. (Agro 2/2026)
+  - E2 (26 ha): Jan Mix A 8,000 g (subsurface*); Mar KIE 750 g. (Agro 2/2026)
+  - Note: Source: Agro 2/2026 Appendix 1, 2027 programme (kg/palm converted to g/palm), read from the rendered table; * = subsurface method, otherwise surface. The shared appendix prints C1 (55 ha) under the Darabif P03 list and E1/E2 under P05; hectares match Insan Jaya PM03C1 and PM05E1/E2. F1-F4 August cells are blank. Specs: Mix B 45% SOA, 0% RP, 40% MOP, 14% KIE, 1% BOR; Mix A 45% SOA, 0% RP, 40% MOP, 15% KIE; RP 28-30% P2O5; KIE 27% MgO. For replanted areas and newly supplied palms: 600 g CRF (20:6:14:3) and 500 g RP in the planting hole, no further manuring until nine months after planting. (Agro 2/2026)
 Fertiliser programme (this year) 2026:
   - E1 (92 ha): Jan Mix B 9,000 g (subsurface); Mar KIE 750 g = 9,750 g/palm/year (computed). (Agro 1/2026)
   - E2 (26 ha): Jan Mix B 9,000 g (subsurface); Mar KIE 750 g = 9,750 g/palm/year (computed). (Agro 1/2026)
@@ -175,39 +182,42 @@ Fertiliser programme (previous year) 2025:
   - E1 (92 ha): Jan Mix B 9,000 g (sub-soil); Mar KIE 750 g; Jun RP 1,500 g = 11,250 g/palm/year (computed). (Agro 1/2025)
   - E2 (26 ha): Jan Mix B 9,000 g (sub-soil); Mar KIE 750 g; Jun RP 1,500 g (appendix lists E2 as 113.6 acres = 46 ha) = 11,250 g/palm/year (computed). (Agro 1/2025)
   - Note: Source: Agro 1/2025 Appendix 1 (kg/palm converted to g/palm); program unchanged from the plan, surface broadcast unless sub-soil. Months from column positions; the C1 row is printed under the Darabif list but carries 135.42 acres (= 55 ha). Mix B 45% SOA, 0% RP, 40% MOP, 14% KIE, 1% BOR. 2025 completion: delays of 2-3 months in some blocks; programme completed Jan 2026 (Agro). (Agro 1/2025)
-Pests & diseases:
-  - Ganoderma census Dec 2025: E2: 46.00 ha (blocking table has E2 at 26 ha), 136 SPH, 6,256 palms, 56 affected, printed 0.009 (computed 0.90%). Census covers C1 and E2 only: 101 ha, 13,736 palms, 129 affected, printed 0.009 (computed 0.94%); PA says '0.009%' and no further Ganoderma census needed. Agro 1/2025: Ganoderma symptoms (frond snapping, fallen palms) in E1; de-bole fallen palms; mounding only if infection exceeds 5%. Agro 1/2026: sporadic, census and de-boling advised. (PA 1/2026)
 Yield:
-  - Yield by year: 2023: 21.08 t/ha; 2024: 23.02 t/ha; 2025 (Jan-Dec 2025): 18.73 t/ha, variance -18.6% on 2024 (118 ha). (Agro 1/2026)
-  - Jan 2026 vs Jan 2025: 1.47 t/ha in Jan 2026 vs 1.46 t/ha in Jan 2025 (+0.7%). (Agro 1/2026)
-  - Jan-Mar 2026 vs estimate: Actual 362.90 t = 3.08 t/ha vs estimate 637.00 t (5.40 t/ha); full-year 2026 estimate 2,714.00 t = 23.00 t/ha. (PA 1/2026)
-  - Jan-Feb 2025 vs 2024: 3.27 t/ha as of Feb 2025 vs 4.75 t/ha as of Feb 2024 (-30.5%). (Agro 1/2025)
-  - Harvest rounds 2025: 16 rounds cumulative to Dec 2025 = 67% of the 24-round target (Agro). (Agro 1/2026)
+  - Jan–Aug 2026 vs Jan–Aug 2025: 8.12 t/ha as at August 2026 vs 12.65 t/ha in 2025 (-36%); 118 ha. (Agro 2/2026)
 Harvesting:
-  - Harvest interval Jan 2025–Jan 2026: Jan-25 6-7; Feb 13-14; Mar 14-15; Apr 13; May 16-20; Jun 17; Jul 19-22; Aug 20-23; Sep 15; Oct 7-11; Nov 15-24; Dec 11-18; Jan-26 14-19 (Agro 1/2026)
-  - Rounds Dec 2025 and Mar 2026: Dec 2025: 1.00 round in the month, 16.00 rounds to date (of 24). Mar 2026: 2.00 rounds in the month, 5.00 rounds to date (budget 6.0). (PA 1/2026)
-  - Harvester output (Mar 2026): Rate RM35.00/t; 1.80 t per man-day; average earning RM63.00 per man-day. (PA 1/2026)
-  - Interval status Jan 2026: Partially met the standard: 14 days rising to 19 days. Harvester earning RM63.00/day below minimum wage (RM65.38) and needs improving (PA). Manual loading direct onto lorry. (Agro 1/2026)
-  - Quality Mar 2025: Crop quality acceptable in E1, evacuation smooth (Agro 1/2025). (Agro 1/2025)
-  - Rounds Feb 2025: 3.50 rounds (88%). (Agro 1/2025)
+  - Harvest rounds 2026: PA Table 17: 1.50 rounds in Jul 2026, 12.25 rounds to date vs 14.00 required (1.75 short, mainly harvester shortage), interval 15-20 days in July. Agro Table 22: 14.25 rounds to Aug 2026 = 89% of target; harvesting frequency needs to improve. (PA 2/2026 · Agro 2/2026)
+  - Harvest interval Jan–Aug 2026: Jan 13-22; Feb 17-18; Mar 12-27; Apr 12-14; May 13-20; Jun 13-17; Jul 15-20; Aug 17-18 days (Agro Table 9). Longest interval in the estate: 27 days in March. (Agro 2/2026)
+  - Harvester output (Jul 2026): Rate RM38.00 per tonne; 1.55 t per man-day; average earning RM58.90 per man-day. PA: productivity low, resulting in low income; mechanised infield collection advised. (PA 2/2026)
+  - Crop quality (P05E-1, Sep 2026): Agro assessment of freshly harvested bunches on platforms in P05E-1 and P15G-3: platforms 1 and 2 ripe 100%, platform 3 ripe 100% (overnight bunches). (Agro 2/2026)
+  - Evacuation: FFB loaded manually directly onto the lorry, then transported to Rompin Palm Oil Mill. (PA 2/2026)
 Pruning:
-  - Progressive pruning: 864 ha of 1,416 ha programmed = 61% (Dec 2025). | First 2026 round: 26 ha of 118 ha = 22%. | 3-round programme to date 354 ha, completed 78 ha = 22%; annual programme 1,416 ha. (Agro 1/2026 · PA 1/2026)
-  - Condition: Slight under-pruning, hanging fronds from delayed pruning, E1 (Agro photos 25-26; PA photo 15): needs prompt action; PA: only 22% of the Q1 2026 programme done. Agro 1/2025: premature frond snapping in E1, E2; inconsistent frond heaps in E2. 2025 shortfall due to operational constraints and worker availability. (Agro 1/2026)
+  - Progressive pruning 2026: PA Table 15 (to Jul): programme 1,416.00 ha (12 rounds), done 470.00 ha, 3.98 rounds, 33%. Agro Table 11 (to Aug): programme to date 944.00 ha, done 546.00 ha, 58%. (PA 2/2026 · Agro 2/2026)
+  - Under-pruning PM05E1: PA: pruning in PM05E1 delayed, severe under-pruning with heavy dried fronds; about 52.00 of the 92.00 ha required corrective pruning; work ongoing at RM3.00 per palm; should be expedited to avoid crop losses as harvesting is difficult. Some areas of PM05E have dried hanging fronds because harvesters were prioritised for harvesting. Agro: areas needing attention on hilly terrain in P05E; pruning Good/Fair, sanitation Good in E1 and E2. (PA 2/2026 · Agro 2/2026)
+Nutrients:
+  - Leaf analysis 2026 (E1, E2): E1: N 2.80 H, P 0.165 N, K 1.08 H, Mg 0.23 ML, Ca 0.52 N, B 33.00 H. E2: N 2.78 H, P 0.166 N, K 1.06 H, Mg 0.24 ML, Ca 0.55 N, B 23.35 H. Agro: PM05E highest nitrogen; magnesium medium-low. (Agro 2/2026)
 Field:
-  - Palm census: E1 92 ha 12,512 palms SPH 136; E2 26 ha 3,536 palms SPH 136. Block 118 ha. GIS palm census by PARAS completed (PA Mar 2026): use for fertiliser needs. (Agro 1/2026)
-  - Age: Planted 2005 (2005/E). 5 ha plantable vacant land (ravine area) at P05E1 was GPS surveyed for planting (Mar 2025); not planted. Estate: 64% prime mature and 36% old palms (Agro 1/2025); palm ages 11 to 23 years, no replanting (Agro 1/2026). (Agro 1/2025)
-  - Vacant land: 5.00 ha plantable vacant land (ravine area) in P05E1 (Agro 1/2025); estate also has 30 ha unplantable hilly rocky land. (Agro 1/2025)
+  - Palm census: E1 92.00 ha, 12,512 palms, SPH 136; E2 26.00 ha, 3,536 palms, SPH 136 (Agro Table 5, unchanged). PA Table 2 prints SPH 133 for E1 and E2. (Agro 2/2026 · PA 2/2026)
+  - Drains: PA: identify potentially silted drains and schedule desilting for the next budget, mainly in low-lying PM05E and PM14F. (PA 2/2026)
+  - Planting: Field 2005E (planted 2005). (Agro 2/2026)
 
 BLOCK P14F (164.0 ha, planted 2014, Mature)
-Spraying progress (Jan–Mar 2026):
-  - Circle spraying: 0% — not started (PA 1/2026)
-  - Selective / inter-row: 33% — 164.00 ha, 1 round (PA 1/2026)
+Manuring progress (as of Aug 2026):
+  - Mix B · round 3 (Aug): 0% — pending; in progress Sep 2026 (Agro 2/2026)
+Spraying progress (PA to Jul 2026 (of year) · Agro to Aug 2026 (of programme to date)):
+  - Circle · PA: 33.33% — 164 of 492 ha · 1.00 round (PA 2/2026)
+  - Selective · PA: 55.28% — 272 of 492 ha · 1.66 rounds (PA 2/2026)
+  - Circle · Agro: 50% — 164 of 328 ha to date (Agro 2/2026)
+  - Inter-row · Agro: 100% — 328 of 328 ha to date (Agro 2/2026)
 Manuring progress:
-  - Quality check (F3, Feb 2026): Mix B at 2.25 kg per palm applied by 3 workers, 105 bags, average 35 bags per person (acceptable). Quality generally acceptable with minimal lumpy fertiliser, narrow bands and caking; application fully monitored by staff (photos 1-4). (Agro 1/2026)
-  - 2024 programme deviation (Agro 1/2025): Mix B rounds 1 and 2 in F1-F4 3-5 months late; round 3 in F1-F4 3-4 months late; Kieserite round 1 in F2-F4 6 months late. (Agro 1/2025)
+  - Mix B round 3 (Aug 2026): Agro: the third round of Mixture B scheduled for August 2026 remains pending in Block F (all sub-blocks) and was still in progress in September 2026. (Agro 2/2026)
 Spraying & weeding:
-  - Weeding 2025 (Jan–Dec): 492 ha done of 492 ha programmed (3 rounds) = 3 rounds, 100% (PA). Agro round 1/2/3 (%): 100/100/100. | 328 ha done of 492 ha programmed (3 rounds) = 2 rounds, 67% (PA). Agro round 1/2/3 (%): 100/100/-. (PA 1/2026)
-  - Weeds: Scattered Clidemia hirta in F1, F2 (continue selective spraying); Ageratum regenerating in circles of F1 and F2 that were due; VOPs in recently rehabilitated F3 (hilly), regeneration in circles and inter-row; four circle rounds done (acceptable). Agro 1/2025: Clidemia in F1 and F2, bamboo persistent in F4, VOPs at low level in F4 and F2, weedy circles in F4 and F1. (Agro 1/2026)
+  - Weeding observations: PA: broadleaf weeds quite thick in parts of PM14F; satisfactory palm circle spraying in 14F4 (photo). Agro: circle and inter-row condition Good in F1-F4. (PA 2/2026 · Agro 2/2026)
+Fertiliser programme (next year) 2027:
+  - F1 (33 ha): Jan Mix B 2,250 g; Mar KIE 750 g; Apr Mix B 2,250 g; Jun RP 1,500 g; Jul Mix B 2,250 g; Oct Mix B 2,250 g. (Agro 2/2026)
+  - F2 (45 ha): Jan Mix B 2,250 g; Mar KIE 750 g; Apr Mix B 2,250 g; Jun RP 1,500 g; Jul Mix B 2,250 g; Oct Mix B 2,250 g. (Agro 2/2026)
+  - F3 (56 ha): Jan Mix B 2,250 g; Mar KIE 750 g; Apr Mix B 2,250 g; Jun RP 1,500 g; Jul Mix B 2,250 g; Oct Mix B 2,250 g. (Agro 2/2026)
+  - F4 (30 ha): Jan Mix B 2,250 g; Mar KIE 750 g; Apr Mix B 2,250 g; Jun RP 1,500 g; Jul Mix B 2,250 g; Oct Mix B 2,250 g. (Agro 2/2026)
+  - Note: Source: Agro 2/2026 Appendix 1, 2027 programme (kg/palm converted to g/palm), read from the rendered table; * = subsurface method, otherwise surface. The shared appendix prints C1 (55 ha) under the Darabif P03 list and E1/E2 under P05; hectares match Insan Jaya PM03C1 and PM05E1/E2. F1-F4 August cells are blank. Specs: Mix B 45% SOA, 0% RP, 40% MOP, 14% KIE, 1% BOR; Mix A 45% SOA, 0% RP, 40% MOP, 15% KIE; RP 28-30% P2O5; KIE 27% MgO. For replanted areas and newly supplied palms: 600 g CRF (20:6:14:3) and 500 g RP in the planting hole, no further manuring until nine months after planting. (Agro 2/2026)
 Fertiliser programme (this year) 2026:
   - F1 (33 ha): Jan Mix B 2,250 g; Mar KIE 750 g; Apr Mix B 2,250 g; Jul Mix B 2,250 g; Sep RP 1,750 g; Oct Mix B 2,250 g = 11,500 g/palm/year (computed). (Agro 1/2026)
   - F2 (45 ha): Mix B 2,250 g x4 (first Jan, three more rounds Apr-Oct); KIE 750 g (Mar); RP 1,750 g = 11,500 g/palm/year (computed). (Agro 1/2026)
@@ -221,47 +231,42 @@ Fertiliser programme (previous year) 2025:
   - F3 (56 ha): Feb Mix B 2,250 g; Mar KIE 750 g; May Mix B 2,250 g; Aug Mix B 2,250 g; Sep RP 1,750 g; Nov Mix B 2,250 g = 11,500 g/palm/year (computed). (Agro 1/2025)
   - Note: Source: Agro 1/2025 Appendix 1 (kg/palm converted to g/palm); program unchanged from the plan, surface broadcast unless sub-soil. Months from column positions; the C1 row is printed under the Darabif list but carries 135.42 acres (= 55 ha). Mix B 45% SOA, 0% RP, 40% MOP, 14% KIE, 1% BOR. 2025 completion: delays of 2-3 months in some blocks; programme completed Jan 2026 (Agro). (Agro 1/2025)
 Pests & diseases:
-  - Rat census Dec 2025–Jan 2026: F1: Dec-25 13.00% / Jan-26 9.00% (Agro); PA Dec 2025 17 of 200 palms = 8.50%; F2: Dec-25 11.00% / Jan-26 9.50% (Agro); PA Dec 2025 18 of 200 palms = 9.00%; F3: Dec-25 12.50% / Jan-26 8.50% (Agro); PA Dec 2025 16 of 200 palms = 8.00%; F4: Dec-25 10.50% / Jan-26 8.50% (Agro); PA Dec 2025 18 of 200 palms = 9.00%. Dec 2025 above the 10% threshold in all blocks (Agro); Jan 2026 no block over 10% (G3 at 10.00%). PA: estate census Dec 2025 total 143 of 1,600 = 8.94%, below threshold. (Agro 1/2026)
-  - Rat baiting 1st campaign (Dec 2025): F1 (33 ha, 4,488 palms): R1 4,488 baits 100%, R2 3,257 73%, R3 1,530 34% | F2 (45 ha, 6,125 palms): R1 6,125 baits 100%, R2 3,959 65%, R3 2,000 33% | F3 (56 ha, 7,616 palms): R1 7,616 baits 100%, R2 5,027 66%, R3 4,100 54% | F4 (30 ha, 4,080 palms): R1 4,080 baits 100%, R2 2,845 70%, R3 1,160 28% (PA 1/2026)
-  - Rat baiting 2nd campaign (Dec 2025): F1: R1 4,488 100%, R2 1,997 44%, R3 750 17% | F2: R1 6,125 100%, R2 4,016 66%, R3 1,400 23% | F3: R1 7,616 100%, R2 4,699 62%, R3 2,348 31% | F4: R1 4,080 100%, R2 1,572 39%, R3 590 14% (PA 1/2026)
-  - Baiting label note: The Agro and PA baiting tables print F1-F4 with 22/39/66/19 ha and G1-G4 with 33/45/56/30 ha, the reverse of the blocking system (F1-F4 33/45/56/30 ha; G1-G4 22/39/66/19 ha). The rows were assigned by hectares and palm count, so printed G1-G4 are shown here under F1-F4 and printed F1-F4 under G1-G4. R1/R2/R3 are the three rounds of each campaign; % as printed. (PA 1/2026)
-  - Control assessment: Campaign incomplete: only a few blocks below 20% bait acceptance (F1 17% and F4 14% in 2nd campaign round 3); estate must conclude only once acceptance is consistently below 20%. Procedure: quarterly census, one bait per palm in one direction, follow-up census one month after baiting (Agro 4.5.4-4.5.6). Fresh rat attack seen at platform (photos 55-56) but not significant (Feb 2026). Mar 2026: no baiting progress, rat attack minimal (PA). (Agro 1/2026)
-  - Rats 2025 (Agro 1/2025): Two rat baiting rounds in 2024; fresh rat damage on palms in F2; full census not done by Feb 2025. (Agro 1/2025)
-  - Ganoderma: None detected in P14 (Agro 1/2025); sporadic estate-wide in Feb 2026. (Agro 1/2025)
+  - Rat baiting 2026 (1st campaign): PA Table 13: PM14/F1-F4 164.00 ha, BUTIK G2, 1 bait per palm, 164.00 ha done, 3.0 rounds to date. Agro Table 13 (Aug 2026): F1 4,488 palms: R1 4,488 baits 100%, R2 3,142 70%, R3 1,302 29% | F2 6,120: R1 6,120 100%, R2 4,300 70%, R3 1,713 28% | F3 7,616: R1 7,616 100%, R2 5,484 72%, R3 2,209 29% | F4 4,080: R1 4,080 100%, R2 2,856 70%, R3 1,224 30%. No 2nd campaign. (PA 2/2026 · Agro 2/2026)
 Yield:
-  - Yield by year: 2023: 21.52 t/ha; 2024: 23.88 t/ha; 2025 (Jan-Dec 2025): 28.47 t/ha, variance +19.2% on 2024 (164 ha). (Agro 1/2026)
-  - Jan 2026 vs Jan 2025: 1.46 t/ha in Jan 2026 vs 1.39 t/ha in Jan 2025 (+5.0%). (Agro 1/2026)
-  - Jan-Mar 2026 vs estimate: Actual 606.83 t = 3.70 t/ha vs estimate 900.00 t (5.49 t/ha); full-year 2026 estimate 4,756.00 t = 29.00 t/ha. (PA 1/2026)
-  - Jan-Feb 2025 vs 2024: 2.42 t/ha as of Feb 2025 vs 2.12 t/ha as of Feb 2024 (+14.0%). (Agro 1/2025)
-  - Harvest rounds 2025: 16.13 rounds cumulative to Dec 2025 = 67% of the 24-round target (Agro). (Agro 1/2026)
-  - Remark: Agro: strong 2025 performance in P14F and P15G drove the estate increase; P14F is the best block (+19.2%). Agro 1/2025: bunch setting in P14F promising for the following months. (Agro 1/2026)
+  - Jan–Aug 2026 vs Jan–Aug 2025: 10.76 t/ha as at August 2026 vs 16.89 t/ha in 2025 (-36%); 164 ha. (Agro 2/2026)
 Harvesting:
-  - Harvest interval Jan 2025–Jan 2026: Jan-25 22-28; Feb 24-25; Mar 18; Apr 19-22; May 21-23; Jun 23-25; Jul 20-23; Aug 18-21; Sep 18; Oct 22; Nov 15-19; Dec 19-24; Jan-26 16-14 (as printed) (Agro 1/2026)
-  - Rounds Dec 2025 and Mar 2026: Dec 2025: 2.00 round in the month, 16.13 rounds to date (of 24). Mar 2026: 2.00 rounds in the month, 6.00 rounds to date (budget 6.0). (PA 1/2026)
-  - Harvester output (Mar 2026): Rate RM40.00/t; 4.10 t per man-day; average earning RM164.00 per man-day. (PA 1/2026)
-  - Evacuation: One mini tractor with highlift trailer serves P14F and P15G for loading at field platform and carry to lorry bin on the main road, then to Rompin Palm Oil Mill. (PA 1/2026)
-  - Quality issues (F3): Rotten bunches on platforms in F3: underripe bunches rejected at platform pre-check and left in field (Estate Manager); unharvested bunches after corrective pruning; overripe fruit raises loose fruit risk; integrate sanitation with pruning (Agro 4.1.6-4.1.7, photos 13-18). (Agro 1/2026)
-  - Rounds Feb 2025: 3.00 rounds (75%). (Agro 1/2025)
+  - Harvest rounds 2026: PA Table 17: 2.00 rounds in Jul 2026, 15.00 rounds to date (requirement 14.00), interval 11-20 days in July. Agro Table 22: 17.00 rounds to Aug 2026 = 106% of target, the highest. (PA 2/2026 · Agro 2/2026)
+  - Harvest interval Jan–Aug 2026: Jan 14-28; Feb 10-17; Mar 14-17; Apr 11-15; May 11-13; Jun 15-17; Jul 11-20; Aug 13-21 days (Agro Table 9). 28 days in January. (Agro 2/2026)
+  - Harvester output (Jul 2026): Rate RM40.00 per tonne; 2.77 t per man-day; average earning RM110.80 per man-day; satisfactory. (PA 2/2026)
+  - Evacuation: Mini tractor with highlift trailer loads FFB from the field platform into the lorry bin on the main road, then to Rompin Palm Oil Mill. (PA 2/2026)
 Pruning:
-  - Progressive pruning: 1,968 ha of 1,968 ha programmed = 100% (Dec 2025). | First 2026 round: 164 ha of 164 ha = 100%. | 3-round programme to date 492 ha, completed 492 ha = 100%; annual programme 1,968 ha. (Agro 1/2026 · PA 1/2026)
-  - Condition: Canopy acceptable (photo 14: satisfactory in F4). Agro 1/2025: frond heap inconsistent in F1, F4. (Agro 1/2026)
+  - Progressive pruning 2026: PA Table 15 (to Jul): programme 1,968.00 ha (12 rounds), done 1,148.00 ha, 7.00 rounds, 58%; appearance satisfactory. Agro Table 11 (to Aug): programme to date 1,312.00 ha, done 1,312.00 ha, 100%. (PA 2/2026 · Agro 2/2026)
+  - Condition (Agro): Pruning Good; sanitation Good in F1-F4. (Agro 2/2026)
 Nutrients:
-  - Magnesium deficiency (F3): Mg deficiency symptoms in F3, particularly hilly areas (Feb 2026, photos 23-24): monitor and ensure fertiliser applied evenly with special care on hills. (Agro 1/2026)
+  - Leaf analysis 2026 (F1–F4): F1: N 2.77 H, P 0.165 N, K 1.04 N, Mg 0.27 N, Ca 0.64 H, B 16.55 H. F2: N 2.68 N, P 0.166 N, K 1.04 N, Mg 0.28 N, Ca 0.65 H, B 17.03 H. F3: N 2.67 N, P 0.167 N, K 1.12 H, Mg 0.28 N, Ca 0.6 H, B 16.89 H. F4: N 2.74 H, P 0.166 N, K 1.14 H, Mg 0.27 N, Ca 0.53 N, B 16.62 H. (Agro 2/2026)
 Field:
-  - Palm census: F1 33 ha 4,488; F2 45 ha 6,120; F3 56 ha 7,616; F4 30 ha 4,080 palms (all SPH 136). Block 164 ha. GIS palm census by PARAS completed (PA Mar 2026): use for fertiliser needs. (Agro 1/2026)
-  - Age: Planted 2014 (2014/F). Estate: 64% prime mature and 36% old palms (Agro 1/2025); palm ages 11 to 23 years, no replanting (Agro 1/2026). (Agro 1/2025)
-  - Roads: Road grading required in F1 (photo 11); satisfactory in F2 (photo 12). (PA 1/2026)
+  - Palm census: F1 33.00 ha 4,488 palms; F2 45.00 ha 6,120; F3 56.00 ha 7,616; F4 30.00 ha 4,080; SPH 136 in all (Agro Table 5, unchanged). PA Table 2 SPH: F1 133, F2 128, F3 135, F4 132. (Agro 2/2026 · PA 2/2026)
+  - Drains: PA: schedule desilting for the next budget, mainly in low-lying PM05E and PM14F. (PA 2/2026)
+  - Planting: Field 2014F (planted 2014). (Agro 2/2026)
 
 BLOCK P15G (146.0 ha, planted 2015, Mature)
-Spraying progress (Jan–Mar 2026):
-  - Circle spraying: 0% — not started (PA 1/2026)
-  - Selective / inter-row: 33% — 146.00 ha, 1 round (PA 1/2026)
+Manuring progress (as of Aug 2026):
+  - Mix B · round 3 (Aug): 0% — pending; in progress Sep 2026 (Agro 2/2026)
+Spraying progress (PA to Jul 2026 (of year) · Agro to Aug 2026 (of programme to date)):
+  - Circle · PA: 47.26% — 207 of 438 ha · 1.42 rounds (PA 2/2026)
+  - Selective · PA: 66.67% — 292 of 438 ha · 2.00 rounds (PA 2/2026)
+  - Circle · Agro: 100% — 292 of 292 ha to date (Agro 2/2026)
+  - Inter-row · Agro: 100% — 292 of 292 ha to date (Agro 2/2026)
 Manuring progress:
-  - 2024 programme deviation (Agro 1/2025): Mix B rounds 1 and 2 in G1-G4 3-5 months late; round 4 in G3 not completed in 2024; Kieserite round 1 in G1-G4 6 months late. (Agro 1/2025)
-  - Sub-soil: G3 and G4 are on a sub-soil Mix B programme in 2026 (9,000 g in Jan). (Agro 1/2026)
+  - Mix B round 3 (Aug 2026): Agro: the third round of Mixture B scheduled for August 2026 remains pending in Block G (all sub-blocks) and was still in progress in September 2026. (Agro 2/2026)
 Spraying & weeding:
-  - Weeding 2025 (Jan–Dec): 438 ha done of 438 ha programmed (3 rounds) = 3 rounds, 100% (PA). Agro round 1/2/3 (%): 100/100/100. | 292 ha done of 438 ha programmed (3 rounds) = 2 rounds, 67% (PA). Agro round 1/2/3 (%): 100/100/-. (PA 1/2026)
-  - Weeds: G2: Giant Paspalum infestation (needs targeted follow-up); G3 and G4: woody vegetation, scrub, Stenochlaena, bracken and wild bamboo in hilly parts; VOPs and regenerating wild bamboo in terraces of rehabilitated G3/G4; four circle rounds done (acceptable). Photos: clean terrace strip in G3, VOP sprayed with sodium chlorate in G2, circle spraying in G1. Agro 1/2025: woody weeds, bracken in G3; bamboo noted at G1; weedy circle in G1. (Agro 1/2026)
+  - Weeding observations: PA: PM15G1 circles due for spraying; broadleaf weeds thick in parts of PM15G; satisfactory inter-row weeding in 15G3 with circle spraying to follow; satisfactory soft grass in PM15G1. Agro: circle spraying in Block G completed by the visit; regrowth of Clidemia hirta, Asystasia spp. and grasses in P15G-1, G-2 and G-3 where inter-row spraying was done earlier; overgrown woody vegetation between terraces in PM15G-3, removal started; inter-row Good in G1, Good/Fair in G2-G4. (PA 2/2026 · Agro 2/2026)
+Fertiliser programme (next year) 2027:
+  - G1 (22 ha): Feb Mix B 2,250 g; Mar KIE 750 g; May Mix B 2,250 g; Jun RP 1,500 g; Aug Mix B 2,250 g; Nov Mix B 2,250 g. (Agro 2/2026)
+  - G2 (39 ha): Feb Mix B 2,250 g; Mar KIE 750 g; May Mix B 2,250 g; Jun RP 1,750 g; Aug Mix B 2,250 g; Nov Mix B 2,250 g. (Agro 2/2026)
+  - G3 (66 ha): Feb Mix B 2,250 g; Mar KIE 750 g; May Mix B 2,000 g; Jun RP 1,750 g; Aug Mix B 2,250 g; Nov Mix B 2,000 g. (Agro 2/2026)
+  - G4 (19 ha): Feb Mix B 2,250 g; Mar KIE 750 g; May Mix B 2,000 g; Jun RP 1,750 g; Aug Mix B 2,250 g; Nov Mix B 2,000 g. (Agro 2/2026)
+  - Note: Source: Agro 2/2026 Appendix 1, 2027 programme (kg/palm converted to g/palm), read from the rendered table; * = subsurface method, otherwise surface. The shared appendix prints C1 (55 ha) under the Darabif P03 list and E1/E2 under P05; hectares match Insan Jaya PM03C1 and PM05E1/E2. F1-F4 August cells are blank. Specs: Mix B 45% SOA, 0% RP, 40% MOP, 14% KIE, 1% BOR; Mix A 45% SOA, 0% RP, 40% MOP, 15% KIE; RP 28-30% P2O5; KIE 27% MgO. For replanted areas and newly supplied palms: 600 g CRF (20:6:14:3) and 500 g RP in the planting hole, no further manuring until nine months after planting. (Agro 2/2026)
 Fertiliser programme (this year) 2026:
   - G1 (22 ha): Feb Mix B 2,250 g; Mar KIE 1,000 g; May Mix B 2,000 g; Aug Mix B 2,250 g; Sep RP 1,500 g; Nov Mix B 2,000 g = 11,000 g/palm/year (computed). (Agro 1/2026)
   - G2 (39 ha): Feb Mix B 2,250 g; Mar KIE 1,000 g; May Mix B 2,000 g; Aug Mix B 2,250 g; Sep RP 1,500 g; Nov Mix B 2,000 g = 11,000 g/palm/year (computed). (Agro 1/2026)
@@ -275,33 +280,22 @@ Fertiliser programme (previous year) 2025:
   - G4 (19 ha): Feb Mix B 2,250 g; Mar KIE 750 g; May Mix B 2,000 g; Aug Mix B 2,250 g; Sep RP 2,000 g; Nov Mix B 2,000 g = 11,250 g/palm/year (computed). (Agro 1/2025)
   - Note: Source: Agro 1/2025 Appendix 1 (kg/palm converted to g/palm); program unchanged from the plan, surface broadcast unless sub-soil. Months from column positions; the C1 row is printed under the Darabif list but carries 135.42 acres (= 55 ha). Mix B 45% SOA, 0% RP, 40% MOP, 14% KIE, 1% BOR. 2025 completion: delays of 2-3 months in some blocks; programme completed Jan 2026 (Agro). (Agro 1/2025)
 Pests & diseases:
-  - Rat census Dec 2025–Jan 2026: G1: Dec-25 11.50% / Jan-26 8.00% (Agro); PA Dec 2025 17 of 200 palms = 8.50%; G2: Dec-25 10.00% / Jan-26 9.00% (Agro); PA Dec 2025 18 of 200 palms = 9.00%; G3: Dec-25 12.00% / Jan-26 10.00% (Agro); PA Dec 2025 19 of 200 palms = 9.50%; G4: Dec-25 13.00% / Jan-26 9.50% (Agro); PA Dec 2025 20 of 200 palms = 10.00%. Dec 2025 above the 10% threshold in all blocks (Agro); Jan 2026 no block over 10% (G3 at 10.00%). PA: estate census Dec 2025 total 143 of 1,600 = 8.94%, below threshold. (Agro 1/2026)
-  - Rat baiting 1st campaign (Dec 2025): G1 (22 ha, 2,992 palms): R1 2,992 baits 100%, R2 1,790 60%, R3 1,555 52% | G2 (39 ha, 5,304 palms): R1 5,304 baits 100%, R2 3,600 68%, R3 2,225 42% | G3 (66 ha, 8,976 palms): R1 8,976 baits 100%, R2 6,179 69%, R3 3,755 42% | G4 (19 ha, 2,584 palms): R1 2,584 baits 100%, R2 1,990 77%, R3 2,050 79% (PA 1/2026)
-  - Rat baiting 2nd campaign (Dec 2025): G1: R1 2,992 100%, R2 3,482 116%, R3 1,299 43% | G2: R1 5,304 100%, R2 4,468 84%, R3 1,901 36% | G3: R1 8,976 100%, R2 5,124 57%, R3 2,221 25% | G4: R1 2,584 100%, R2 2,962 115%, R3 1,221 47% (PA 1/2026)
-  - Control assessment: Bait acceptance in 2nd campaign R3: G1 43%, G2 36%, G3 25%, G4 47% (none below 20%). Agro: extensive rat attack especially in P14 and P15 remains a concern (Group MD item 7); rat damage 'under control but control did not fully comply with procedures'. Agro 1/2025: fresh damage on platforms in G3. (Agro 1/2026)
-  - Ganoderma: None detected in P15 (Agro 1/2025). (Agro 1/2025)
+  - Rat baiting 2026 (1st campaign): PA Table 13: PM15/G1, G2, G4 80.00 ha, BUTIK G2, 1 bait per palm, 3.0 rounds; PM15/G3 66.00 ha, STORM, 4.0 rounds. Agro Table 13 (Aug 2026): G1 2,992 palms: R1 2,992 100%, R2 2,215 74%, R3 898 30% | G2 5,304: R1 5,304 100%, R2 3,872 73%, R3 1,591 30% | G3 8,976: R1 8,976 100%, R2 6,643 74%, R3 4,488 50%, R4 2,693 30% | G4 2,584: R1 2,584 100%, R2 1,679 65%, R3 724 28%. No 2nd campaign. (PA 2/2026 · Agro 2/2026)
 Yield:
-  - Yield by year: 2023: 16.97 t/ha; 2024: 18.84 t/ha; 2025 (Jan-Dec 2025): 21.14 t/ha, variance +12.2% on 2024 (146 ha). (Agro 1/2026)
-  - Jan 2026 vs Jan 2025: 1.69 t/ha in Jan 2026 vs 0.9 t/ha in Jan 2025 (+87.8%). (Agro 1/2026)
-  - Jan-Mar 2026 vs estimate: Actual 518.37 t = 3.55 t/ha vs estimate 735.00 t (5.03 t/ha); full-year 2026 estimate 3,504.00 t = 24.00 t/ha. (PA 1/2026)
-  - Jan-Feb 2025 vs 2024: 1.82 t/ha as of Feb 2025 vs 2.23 t/ha as of Feb 2024 (-18.0%). (Agro 1/2025)
-  - Harvest rounds 2025: 16.13 rounds cumulative to Dec 2025 = 67% of the 24-round target (Agro). (Agro 1/2026)
-  - Remark: Hilly areas of P15G need most focus to maximise production (Agro 6.9). 2025 yield still the lowest on the estate (21.14 t/ha) though +12.2%. (Agro 1/2026)
+  - Jan–Aug 2026 vs Jan–Aug 2025: 9.27 t/ha as at August 2026 vs 12.80 t/ha in 2025 (-28%); 146 ha. (Agro 2/2026)
 Harvesting:
-  - Harvest interval Jan 2025–Jan 2026: Jan-25 24-27; Feb 24-25; Mar 12-15; Apr 11-16; May 20-22; Jun 12-20; Jul 21-22; Aug 16-26; Sep 22; Oct 24; Nov 23; Dec 24-27; Jan-26 20-22 (Agro 1/2026)
-  - Rounds Dec 2025 and Mar 2026: Dec 2025: 1.50 round in the month, 16.13 rounds to date (of 24). Mar 2026: 2.00 rounds in the month, 6.00 rounds to date (budget 6.0). (PA 1/2026)
-  - Harvester output (Mar 2026): Rate RM40.00/t; 3.34 t per man-day; average earning RM133.60 per man-day. (PA 1/2026)
-  - Interval status Jan 2026: Clearly above the 15-day standard; hilly terrain and heavy rain restricted access in 2025 (Agro 4.1.2). (Agro 1/2026)
-  - Crop quality (G3): Platform 1 ripe 100%; platform 2 ripe 98% unripe 2%; platform 3 ripe 95% unripe 5% (Feb 2026). Control unripe incidence. (Agro 1/2026)
-  - Quality issues Mar 2025: Significant over-ripe bunches in G1 and G2 from extended intervals; rotten bunches on palms in G1/G2; FFB left overnight in G4; oxidised loose fruit in hilly G1 and G2 (Agro 1/2025). (Agro 1/2025)
-  - Rounds Feb 2025: 3.13 rounds (78%). (Agro 1/2025)
+  - Harvest rounds 2026: PA Table 17: 2.00 rounds in Jul 2026, 14.50 rounds to date (requirement 14.00), interval 13-19 days in July. Agro Table 22: 16.50 rounds to Aug 2026 = 103% of target. (PA 2/2026 · Agro 2/2026)
+  - Harvest interval Jan–Aug 2026: Jan 12-25; Feb 12-19; Mar 14-17; Apr 11-13; May 11-13; Jun 15-18; Jul 13-19; Aug 14-20 days (Agro Table 9). (Agro 2/2026)
+  - Harvester output (Jul 2026): Rate RM40.00 per tonne; 2.36 t per man-day; average earning RM94.40 per man-day; satisfactory. (PA 2/2026)
+  - Delays and crop quality (Sep 2026): Agro: slight harvesting delays in PM15G, particularly hilly areas where terrain may slow harvesting. Crop quality in P15G-3: platforms ripe 100%, but overnight bunches on platform 3 show crop evacuation was not efficient in the hilly area; evacuation should be improved. PA: mini tractor with highlift trailer loads FFB to the lorry bin on the main road. (Agro 2/2026 · PA 2/2026)
 Pruning:
-  - Progressive pruning: 1,752 ha of 1,752 ha programmed = 100% (Dec 2025). | First 2026 round: 146 ha of 146 ha = 100%. | 3-round programme to date 438 ha, completed 438 ha = 100%; annual programme 1,752 ha. (Agro 1/2026 · PA 1/2026)
-  - Condition: Some over-pruned palms during corrective pruning in G4, not serious; PA photo 13: satisfactory in G2. Agro 1/2025: frond heaps inconsistent in G1. (Agro 1/2026)
+  - Progressive pruning 2026: PA Table 15 (to Jul): programme 1,752.00 ha (12 rounds), done 885.00 ha, 6.06 rounds, 51%; appearance satisfactory. Agro Table 11 (to Aug): programme to date 1,168.00 ha, done 885.00 ha, 76%. (PA 2/2026 · Agro 2/2026)
+  - Condition: Agro: pruning Good, sanitation Good in G1-G4. PA: frond stacking needs improvement in PM15G3. (Agro 2/2026 · PA 2/2026)
 Nutrients:
-  - Palm condition (G3, G4): Improvement in vigour in hilly sections of G3 and G4 but nutrient deficiency symptoms remain on a number of palms (photos 19-22); Group MD: nutrient status suboptimal especially in P15G. Agro 1/2025: retarded growth and small bunches in laterite areas and where shrubs overgrew, especially G3; some G3 sections far from satisfactory; EFB mulching 40 t/ha recommended for laterite areas. (Agro 1/2026)
+  - Leaf analysis 2026 (G1–G4): G1: N 2.66 N, P 0.161 N, K 1.1 H, Mg 0.27 N, Ca 0.53 N, B 14.24 N. G2: N 2.67 N, P 0.159 ML, K 1.06 H, Mg 0.26 N, Ca 0.53 N, B 12.96 N. G3: N 2.62 N, P 0.156 ML, K 1.04 N, Mg 0.25 ML, Ca 0.52 N, B 14.18 N. G4: N 2.74 H, P 0.161 N, K 1.14 H, Mg 0.26 N, Ca 0.54 N, B 17.57 H. (Agro 2/2026)
+  - Palm condition (hilly areas): Agro: palm condition has improved in hilly areas; magnesium deficiency symptoms seen in the hilly areas at the previous visit have improved. (Agro 2/2026)
 Field:
-  - Palm census: G1 22 ha 2,992; G2 39 ha 5,304; G3 66 ha 8,976; G4 19 ha 2,584 palms (all SPH 136). Block 146 ha. GIS palm census by PARAS completed (PA Mar 2026): use for fertiliser needs. (Agro 1/2026)
-  - Age: Planted 2015 (2015/G). Estate: 64% prime mature and 36% old palms (Agro 1/2025); palm ages 11 to 23 years, no replanting (Agro 1/2026). (Agro 1/2025)
-  - Rehabilitation area G3 (about 12 ha): Hilly area, rehabilitation since early 2025; about 5.0 ha still to complete at Dec 2025. Rehabilitated part fair: palms pruned, terrace paths sprayed and passable, but bracken, jungle trees and bamboo thick between terraces. Needs extra road access for tractor/lorry, top priority roads and paths; then pruning, rotten bunch and oxidised loose fruit removal; then removal of jungle trees, bamboo, VOPs, broadleaves and bracken (PA 12.1-12.6, photos 17-22). Thin runt palms and overgrown VOPs in G2 and G3. (PA 1/2026)
-  - Roads: Hilly roads in G2 and G3 need upgrading with motor grader and backhoe, laterite and crusher run (PA 6.4.5, 13.7, photos 9-10). (PA 1/2026)
+  - Rehabilitation PM15G3 (12 ha): PA s.12: work has improved; harvester path sprayed and weed-free; pruning completed with dried fronds and rotten bunches removed; frond stacking needs improvement; remove oxidised loose fruit from palm circles; road access must still be improved for tractors and lorries; then remove jungle trees, bamboo, overgrown VOP, noxious broadleaf and bracken (thick between terraces). (PA 2/2026)
+  - Roads (hilly G2, G3): PA: the road in the hilly area of PM15G2 and PM15G3 was slippery; surface with crusher run. Graded road in PM15G1 satisfactory and passable though wet. (PA 2/2026)
+  - Palm census: G1 22.00 ha 2,992 palms; G2 39.00 ha 5,304; G3 66.00 ha 8,976; G4 19.00 ha 2,584; SPH 136 in all (Agro Table 5, unchanged). PA Table 2 SPH: G1 135, G2 125, G3 128, G4 134. (Agro 2/2026 · PA 2/2026)
+  - Planting: Field 2015G (planted 2015). (Agro 2/2026)
